@@ -951,6 +951,16 @@
           "fr": "Essai aérodynamique au Canada",
           "ar": "اختبار الديناميكا الهوائية في كندا"
         }
+      },
+      {
+        "type": "video",
+        "src": "media/itri-space_launch_platform.mp4",
+        "poster": "media/itri-space_launch_platform.jpg",
+        "caption": {
+          "en": "Mobile launch platform (3D design)",
+          "fr": "Plateforme de lancement mobile (conception 3D)",
+          "ar": "منصة إطلاق متحركة (تصميم ثلاثي الأبعاد)"
+        }
       }
     ]
   },
