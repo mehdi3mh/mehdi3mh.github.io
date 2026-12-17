@@ -788,7 +788,7 @@
   {
     "id": "itri-space",
     "featured": true,
-    "years": "2021 – 2026",
+    "years": "2024 – 2026",
     "categories": [
       "aerospace"
     ],
@@ -817,7 +817,7 @@
     "stack": [],
     "metrics": [
       {
-        "value": 2021,
+        "value": 2024,
         "unit": "",
         "label": {
           "en": "project start",
@@ -834,9 +834,9 @@
           "ar": "نظرة عامة"
         },
         "p": {
-          "en": "A self-funded effort, started in 2021, to build a liquid-propellant rocket engine in Algeria, as a first step toward a small launcher for nanosatellites. With a small team I designed and machined the engine and built its test stand and measurement electronics. The engine was hot-fired at a desert test site in December 2025.",
-          "fr": "Une initiative autofinancée, lancée en 2021, pour construire un moteur-fusée à ergols liquides en Algérie, première étape vers un petit lanceur de nanosatellites. Avec une petite équipe, j'ai conçu et usiné le moteur et construit son banc d'essai et son électronique de mesure. Le moteur a été mis à feu sur un site désertique en décembre 2025.",
-          "ar": "مبادرة بتمويل ذاتي بدأت عام 2021 لبناء محرك صاروخي بالوقود السائل في الجزائر، خطوةً أولى نحو صاروخ صغير لإطلاق الأقمار النانوية. صمّمت مع فريق صغير المحرك وصنعناه، وبنينا منصة اختباره وإلكترونيات القياس. وأُشعل المحرك في موقع اختبار صحراوي في ديسمبر 2025."
+          "en": "A self-funded effort, started in 2024, to build a liquid-propellant rocket engine in Algeria, as a first step toward a small launcher for nanosatellites. With a small team I designed and machined the engine and built its test stand and measurement electronics. The engine was hot-fired at a desert test site in December 2025.",
+          "fr": "Une initiative autofinancée, lancée en 2024, pour construire un moteur-fusée à ergols liquides en Algérie, première étape vers un petit lanceur de nanosatellites. Avec une petite équipe, j'ai conçu et usiné le moteur et construit son banc d'essai et son électronique de mesure. Le moteur a été mis à feu sur un site désertique en décembre 2025.",
+          "ar": "مبادرة بتمويل ذاتي بدأت عام 2024 لبناء محرك صاروخي بالوقود السائل في الجزائر، خطوةً أولى نحو صاروخ صغير لإطلاق الأقمار النانوية. صمّمت مع فريق صغير المحرك وصنعناه، وبنينا منصة اختباره وإلكترونيات القياس. وأُشعل المحرك في موقع اختبار صحراوي في ديسمبر 2025."
         }
       }
     ],
@@ -858,6 +858,16 @@
           "en": "Hot-fire test on the horizontal stand, desert site, 21 Dec 2025",
           "fr": "Essai à feu sur le banc horizontal, site désertique, 21 déc. 2025",
           "ar": "اختبار إشعال على المنصة الأفقية، موقع صحراوي، 21 ديسمبر 2025"
+        }
+      },
+      {
+        "type": "video",
+        "src": "media/itri-space_itri_space_facebook_cover_animation.mp4",
+        "poster": "media/itri-space_itri_space_facebook_cover_animation.jpg",
+        "caption": {
+          "en": "ITRI Space logo",
+          "fr": "Logo d'ITRI Space",
+          "ar": "شعار ITRI Space"
         }
       },
       {
@@ -1169,6 +1179,65 @@
           "en": "Agricultural UAV wiring",
           "fr": "Câblage du drone agricole",
           "ar": "توصيل الدرون الزراعي"
+        }
+      }
+    ]
+  },
+  {
+    "id": "rc-selfdriving",
+    "featured": false,
+    "years": "Licence · BSc",
+    "categories": [
+      "ai",
+      "robotics"
+    ],
+    "cover": "media/rc-selfdriving_rccar.jpg",
+    "preview": "media/rc-selfdriving_rccar.mp4",
+    "title": {
+      "en": "Self-driving RC car",
+      "fr": "Voiture RC autonome",
+      "ar": "سيارة RC ذاتية القيادة"
+    },
+    "tagline": {
+      "en": "Bachelor's graduation project: a small car that drives itself with deep learning on a Raspberry Pi",
+      "fr": "Projet de fin d'études de licence : une petite voiture qui se conduit seule grâce à l'apprentissage profond sur Raspberry Pi",
+      "ar": "مشروع تخرج الليسانس: سيارة صغيرة تقود نفسها بالتعلم العميق على Raspberry Pi"
+    },
+    "org": {
+      "en": "Bachelor's graduation project (Licence)",
+      "fr": "Projet de fin d'études (Licence)",
+      "ar": "مشروع تخرج (ليسانس)"
+    },
+    "role": {
+      "en": "Designer and developer",
+      "fr": "Concepteur et développeur",
+      "ar": "المصمم والمطور"
+    },
+    "stack": [],
+    "metrics": [],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "My bachelor's graduation project: a remote-control car turned into a self-driving one. Using a camera, a Raspberry Pi Model B+ and a deep-learning model, it decides in real time whether to go forward, turn left or turn right, and it detects obstacles in its path.",
+          "fr": "Mon projet de fin d'études de licence : une voiture radiocommandée transformée en voiture autonome. Grâce à une caméra, un Raspberry Pi Model B+ et un modèle d'apprentissage profond, elle décide en temps réel d'avancer, de tourner à gauche ou à droite, et détecte les obstacles sur son chemin.",
+          "ar": "مشروع تخرجي في الليسانس: سيارة تعمل بالتحكم عن بعد حوّلتها إلى سيارة ذاتية القيادة. بفضل كاميرا ولوحة Raspberry Pi Model B+ ونموذج تعلم عميق، تقرر في الوقت الحقيقي التقدم أو الانعطاف يساراً أو يميناً، وتكشف العوائق في طريقها."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/rc-selfdriving_rccar.mp4",
+        "poster": "media/rc-selfdriving_rccar.jpg",
+        "caption": {
+          "en": "The car driving itself and detecting obstacles",
+          "fr": "La voiture se conduit seule et détecte les obstacles",
+          "ar": "السيارة تقود نفسها وتكشف العوائق"
         }
       }
     ]
