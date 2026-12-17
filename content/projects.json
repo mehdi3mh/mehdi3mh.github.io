@@ -1186,7 +1186,7 @@
   {
     "id": "rc-selfdriving",
     "featured": false,
-    "years": "Licence · BSc",
+    "years": "2019",
     "categories": [
       "ai",
       "robotics"
@@ -1204,9 +1204,9 @@
       "ar": "مشروع تخرج الليسانس: سيارة صغيرة تقود نفسها بالتعلم العميق على Raspberry Pi"
     },
     "org": {
-      "en": "Bachelor's graduation project (Licence)",
-      "fr": "Projet de fin d'études (Licence)",
-      "ar": "مشروع تخرج (ليسانس)"
+      "en": "University of Ghardaïa · Bachelor's graduation project",
+      "fr": "Université de Ghardaïa · Projet de fin d'études de licence",
+      "ar": "جامعة غرداية · مشروع تخرج الليسانس"
     },
     "role": {
       "en": "Designer and developer",

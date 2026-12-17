@@ -121,6 +121,14 @@
   ],
   "timeline": [
     {
+      "year": "2019",
+      "text": {
+        "en": "Bachelor's degree (Licence), University of Ghardaïa: self-driving RC car with deep learning.",
+        "fr": "Licence, Université de Ghardaïa : voiture RC autonome par apprentissage profond.",
+        "ar": "ليسانس، جامعة غرداية: سيارة RC ذاتية القيادة بالتعلم العميق."
+      }
+    },
+    {
       "year": "2021",
       "text": {
         "en": "Master's in Computer Science (Ghardaïa): YOLO sheep counting for the national agricultural census.",
@@ -295,6 +303,14 @@
         "en": "Master's in Computer Science: Intelligent Systems for Knowledge Extraction, University of Ghardaïa",
         "fr": "Master en informatique : Systèmes intelligents pour l'extraction des connaissances, Université de Ghardaïa",
         "ar": "ماستر في الإعلام الآلي: الأنظمة الذكية لاستخراج المعرفة، جامعة غرداية"
+      }
+    },
+    {
+      "year": "2019",
+      "text": {
+        "en": "Bachelor's degree (Licence), University of Ghardaïa. Graduation project: a self-driving RC car using deep learning",
+        "fr": "Licence, Université de Ghardaïa. Projet de fin d'études : voiture RC autonome par apprentissage profond",
+        "ar": "ليسانس، جامعة غرداية. مشروع التخرج: سيارة RC ذاتية القيادة بالتعلم العميق"
       }
     }
   ],

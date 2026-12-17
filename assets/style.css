@@ -201,7 +201,7 @@ html[dir="rtl"] .wrow a:hover .w-arrow { transform: scaleX(-1) rotate(-45deg); }
 
 /* ---------- path ---------- */
 .path { padding: clamp(80px, 10vw, 140px) var(--pad); }
-.timeline { position: relative; display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; padding-top: 34px; }
+.timeline { position: relative; display: grid; grid-template-columns: repeat(7, 1fr); gap: 20px; padding-top: 34px; }
 .tl-line { position: absolute; top: 8px; left: 0; right: 0; height: 2px; background: var(--line); }
 .tl-line i { position: absolute; inset: 0; background: var(--accent); transform: scaleX(var(--p, 0)); transform-origin: left; }
 html[dir="rtl"] .tl-line i { transform-origin: right; }
@@ -209,6 +209,7 @@ html[dir="rtl"] .tl-line i { transform-origin: right; }
 .tl-item::before { content: ""; position: absolute; top: -31px; inset-inline-start: 0; width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); transition: background .3s, border-color .3s; }
 .tl-item.on::before { background: var(--accent); border-color: var(--accent); }
 .tl-year { font-family: var(--f-display); font-weight: 600; font-size: 34px; letter-spacing: -.02em; line-height: 1; margin-bottom: 10px; direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tl-year { text-align: right; }
 .tl-item p { margin: 0; font-size: 14.5px; color: var(--ink-2); line-height: 1.5; }
 
 /* ---------- skills ---------- */
@@ -356,6 +357,7 @@ html[lang="ar"] .cs-next h3 { letter-spacing: 0; line-height: 1.35; }
   .tl-line { top: 0; bottom: 0; left: 4px; right: auto; width: 2px; height: auto; }
   html[dir="rtl"] .tl-line { left: auto; right: 4px; }
   .tl-line i { transform: scaleY(var(--p, 0)); transform-origin: top; }
+  html[dir="rtl"] .tl-line i { transform-origin: top; }
   .tl-item::before { top: 8px; inset-inline-start: -27px; }
   .skill-groups { grid-template-columns: 1fr; }
   .talks li { grid-template-columns: 56px 1fr; }
