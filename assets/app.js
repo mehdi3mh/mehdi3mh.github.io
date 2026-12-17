@@ -260,7 +260,15 @@
   function route() {
     if (!PROJECTS) return;
     const m = location.hash.match(/^#\/([\w-]+)/);
-    if (m) { const i = PROJECTS.findIndex((p) => p.id === m[1]); if (i >= 0) return openCase(i, true); }
+    if (m) {
+      const i = PROJECTS.findIndex((p) => p.id === m[1]);
+      if (i >= 0) {
+        // count each opened project as its own page in GoatCounter
+        const gcCount = () => window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: `/project/${m[1]}`, title: t(PROJECTS[i].title), event: false });
+        if (window.goatcounter && window.goatcounter.count) gcCount(); else setTimeout(gcCount, 1500);
+        return openCase(i, true);
+      }
+    }
     closeCase();
   }
   function openCase(i, fromRoute) {
