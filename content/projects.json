@@ -971,6 +971,69 @@
           "fr": "Plateforme de lancement mobile (conception 3D)",
           "ar": "منصة إطلاق متحركة (تصميم ثلاثي الأبعاد)"
         }
+      },
+      {
+        "type": "image",
+        "src": "media/itri-space_received_684329133948506.jpg",
+        "caption": {
+          "en": "Installing the electronics on the test stand",
+          "fr": "Installation de l'électronique sur le banc d'essai",
+          "ar": "تركيب الإلكترونيات على منصة الاختبار"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/itri-space_received_1015870783740146.jpg",
+        "caption": {
+          "en": "Measurement and control box mounted on the stand",
+          "fr": "Boîtier de mesure et de commande monté sur le banc",
+          "ar": "علبة القياس والتحكم مثبتة على المنصة"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/itri-space_received_1698530237365760.jpg",
+        "caption": {
+          "en": "Inside the electronics box",
+          "fr": "L'intérieur du boîtier électronique",
+          "ar": "داخل علبة الإلكترونيات"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/itri-space_received_1030183728989078.jpg",
+        "caption": {
+          "en": "Bench testing the electronics box",
+          "fr": "Essais du boîtier électronique au laboratoire",
+          "ar": "اختبار علبة الإلكترونيات في المخبر"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/itri-space_received_1142058477474861.jpg",
+        "caption": {
+          "en": "Wiring the instrumentation on the stand",
+          "fr": "Câblage de l'instrumentation sur le banc",
+          "ar": "توصيل أجهزة القياس على المنصة"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/itri-space_received_1667505084196939.jpg",
+        "caption": {
+          "en": "Checking sensor readings on the stand",
+          "fr": "Vérification des mesures des capteurs sur le banc",
+          "ar": "التحقق من قراءات الحساسات على المنصة"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/itri-space_received_1832891170848427.jpg",
+        "caption": {
+          "en": "Work on the vertical test stand",
+          "fr": "Travaux sur le banc d'essai vertical",
+          "ar": "العمل على منصة الاختبار العمودية"
+        }
       }
     ]
   },
