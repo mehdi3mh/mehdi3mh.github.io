@@ -1,0 +1,510 @@
+{
+  "name": {
+    "en": "Mohammed Elmehdi Mehaya",
+    "fr": "Mohammed Elmehdi Mehaya",
+    "ar": "محمد المهدي مهاية"
+  },
+  "email": "mehaya.mehdi@gmail.com",
+  "phone": "+213 664 586 868",
+  "location": {
+    "en": "Algiers, Algeria",
+    "fr": "Alger, Algérie",
+    "ar": "الجزائر العاصمة"
+  },
+  "photo": "media/photo.jpg",
+  "hero_video": "media/hero_reel.mp4",
+  "hero_poster": "media/hero_reel.jpg",
+  "hero_hud": [
+    {
+      "t": 0,
+      "label": "ITRI SPACE // HOT FIRE // 21.12.2025"
+    },
+    {
+      "t": 3.4,
+      "label": "MISBAR // SILO CELL // DEPTH → 80 m"
+    },
+    {
+      "t": 6.8,
+      "label": "SILO Nº38 // AI CRACK MAP // 90°–180°"
+    },
+    {
+      "t": 10.2,
+      "label": "CTC-DM // PHOTOGRAMMETRY // 3D MESH"
+    },
+    {
+      "t": 13.1,
+      "label": "UAV // CLOSE-RANGE WALL INSPECTION"
+    }
+  ],
+  "roles": {
+    "en": [
+      "Inspection robotics",
+      "UAV systems",
+      "Embedded AI",
+      "IoT sensing",
+      "Aerospace test benches"
+    ],
+    "fr": [
+      "Robotique d'inspection",
+      "Systèmes de drones",
+      "IA embarquée",
+      "Capteurs IoT",
+      "Bancs d'essai aérospatiaux"
+    ],
+    "ar": [
+      "روبوتات الفحص",
+      "أنظمة الدرونات",
+      "الذكاء الاصطناعي المدمج",
+      "حساسات إنترنت الأشياء",
+      "منصات اختبار الفضاء"
+    ]
+  },
+  "headline": {
+    "en": "I build robots, drones and sensors that go where inspectors shouldn't, and AI that makes sense of what they see.",
+    "fr": "Je conçois des robots, des drones et des capteurs qui vont là où les inspecteurs ne devraient pas aller, et l'IA qui interprète ce qu'ils voient.",
+    "ar": "أبني روبوتات ودرونات وحساسات تصل إلى حيث لا ينبغي أن يذهب المفتشون، وذكاءً اصطناعياً يفهم ما تراه."
+  },
+  "about": {
+    "en": [
+      "I am a development engineer at CTC, Algeria's national body for the technical control of construction. Since 2022 I have led R&D on robotic, AI and IoT tools for inspecting structures: a robot that maps cracks inside 80 m grain silos, a wireless network that tracks crack movement in buildings, and a drone workflow that rebuilds sites in 3D.",
+      "Outside CTC, I co-founded ITRI Space, a self-funded effort to build a liquid-propellant rocket engine in Algeria.",
+      "I work across the whole stack: mechanics, PCBs, firmware, flight control, computer vision and machine learning. Every system on this page was built, broken and fixed in the field."
+    ],
+    "fr": [
+      "Je suis ingénieur de développement au CTC, l'organisme national algérien de contrôle technique de la construction. Depuis 2022, je dirige la R&D sur des outils robotiques, d'IA et d'IoT pour l'inspection des ouvrages : un robot qui cartographie les fissures dans des silos de 80 m, un réseau sans fil qui suit l'évolution des fissures dans les bâtiments, et une chaîne drone qui reconstruit les chantiers en 3D.",
+      "En dehors du CTC, j'ai cofondé ITRI Space, une initiative autofinancée pour construire un moteur-fusée à ergols liquides en Algérie.",
+      "Je travaille sur toute la chaîne : mécanique, circuits imprimés, firmware, contrôle de vol, vision par ordinateur et apprentissage automatique. Chaque système présenté ici a été construit, cassé et réparé sur le terrain."
+    ],
+    "ar": [
+      "أنا مهندس تطوير في CTC، الهيئة الوطنية للمراقبة التقنية للبناء في الجزائر. منذ 2022 أقود البحث والتطوير في أدوات روبوتية وأدوات ذكاء اصطناعي وإنترنت الأشياء لفحص المنشآت: روبوت يرسم خرائط الشقوق داخل صوامع بعمق 80 م، وشبكة لاسلكية تتابع تطور الشقوق في المباني، وسلسلة عمل بالدرون تعيد بناء الورشات في ثلاثة أبعاد.",
+      "وخارج CTC، شاركت في تأسيس ITRI Space، وهي مبادرة بتمويل ذاتي لبناء محرك صاروخي بالوقود السائل في الجزائر.",
+      "أعمل على السلسلة كاملة: الميكانيك، والدارات المطبوعة، والبرمجيات المدمجة، والتحكم في الطيران، والرؤية الحاسوبية، والتعلم الآلي. كل نظام في هذه الصفحة بُني وتعطّل وأُصلح في الميدان."
+    ]
+  },
+  "stats": [
+    {
+      "value": 80,
+      "unit": "m",
+      "label": {
+        "en": "deepest robotic inspection",
+        "fr": "inspection robotisée la plus profonde",
+        "ar": "أعمق فحص روبوتي"
+      }
+    },
+    {
+      "value": 5,
+      "unit": "",
+      "label": {
+        "en": "UAV platforms built or upgraded",
+        "fr": "plateformes de drones construites ou améliorées",
+        "ar": "منصات درون بُنيت أو طُوّرت"
+      }
+    },
+    {
+      "value": 97,
+      "unit": "FPS",
+      "label": {
+        "en": "on-board AI inference",
+        "fr": "inférence IA embarquée",
+        "ar": "استدلال ذكاء اصطناعي على الدرون"
+      }
+    },
+    {
+      "value": 10,
+      "unit": "+",
+      "label": {
+        "en": "custom electronic boards",
+        "fr": "cartes électroniques sur mesure",
+        "ar": "لوحات إلكترونية مصممة"
+      }
+    }
+  ],
+  "timeline": [
+    {
+      "year": "2021",
+      "text": {
+        "en": "Master's in Computer Science (Ghardaïa): YOLO sheep counting for the national agricultural census. Liquid rocket engine R&D begins.",
+        "fr": "Master en informatique (Ghardaïa) : comptage des moutons par YOLO pour le recensement agricole. Début de la R&D moteur-fusée.",
+        "ar": "ماستر في الإعلام الآلي (غرداية): عدّ الأغنام بـ YOLO للإحصاء الفلاحي. وانطلاق البحث في المحرك الصاروخي."
+      }
+    },
+    {
+      "year": "2022",
+      "text": {
+        "en": "Joined CTC. Set up the UAV laboratory and the CTC-DM drone-mapping platform.",
+        "fr": "Entrée au CTC. Création du laboratoire drones et de la plateforme CTC-DM.",
+        "ar": "الالتحاق بـ CTC. تأسيس مخبر الدرونات ومنصة CTC-DM."
+      }
+    },
+    {
+      "year": "2023",
+      "text": {
+        "en": "MISBAR v1.0 field tests in the Annaba port silos and in Boumerdès.",
+        "fr": "Essais terrain de MISBAR v1.0 dans les silos du port d'Annaba et à Boumerdès.",
+        "ar": "اختبارات MISBAR 1.0 الميدانية في صوامع ميناء عنابة وبومرداس."
+      }
+    },
+    {
+      "year": "2024",
+      "text": {
+        "en": "Invited talk at Constantine 3 University. Smart compression press.",
+        "fr": "Conférence invitée à l'Université Constantine 3. Presse de compression intelligente.",
+        "ar": "محاضرة بدعوة في جامعة قسنطينة 3. مكبس الضغط الذكي."
+      }
+    },
+    {
+      "year": "2025",
+      "text": {
+        "en": "MISBAR 2.0 design, UAV fleet upgrade, crack-monitoring system, soil machine learning (Ghardaïa), university teaching in M'sila.",
+        "fr": "Conception de MISBAR 2.0, mise à niveau de la flotte de drones, système de surveillance des fissures, apprentissage automatique des sols (Ghardaïa), enseignement à M'sila.",
+        "ar": "تصميم MISBAR 2.0، وترقية أسطول الدرونات، ونظام مراقبة الشقوق، والتعلم الآلي للتربة (غرداية)، والتدريس الجامعي في المسيلة."
+      }
+    },
+    {
+      "year": "2026",
+      "text": {
+        "en": "Edge-AI fire-detection UAV, wireless crack monitoring, smart safety helmet, national AI-strategy report. Engine hot-fire in the desert (Dec 2025).",
+        "fr": "Drone de détection d'incendie à IA embarquée, surveillance sans fil des fissures, casque de sécurité intelligent, rapport sur la stratégie nationale de l'IA. Essai à feu du moteur dans le désert (déc. 2025).",
+        "ar": "درون كشف الحرائق بالذكاء الاصطناعي المدمج، ومراقبة الشقوق لاسلكياً، وخوذة السلامة الذكية، وتقرير الاستراتيجية الوطنية للذكاء الاصطناعي. واختبار إشعال المحرك في الصحراء (ديسمبر 2025)."
+      }
+    }
+  ],
+  "skills": [
+    {
+      "group": {
+        "en": "Robotics & UAV",
+        "fr": "Robotique et drones",
+        "ar": "الروبوتات والدرونات"
+      },
+      "items": [
+        "ArduPilot",
+        "PX4",
+        "MAVLink2",
+        "Pixhawk",
+        "Gazebo",
+        "SITL",
+        "ROS2",
+        "Mission Planner",
+        "Propulsion sizing",
+        "Cable-driven systems",
+        "SolidWorks"
+      ]
+    },
+    {
+      "group": {
+        "en": "AI & vision",
+        "fr": "IA et vision",
+        "ar": "الذكاء الاصطناعي والرؤية"
+      },
+      "items": [
+        "PyTorch",
+        "TensorFlow",
+        "YOLOv8",
+        "Segmentation",
+        "OpenCV",
+        "scikit-learn",
+        "XGBoost",
+        "LightGBM",
+        "Hailo",
+        "Jetson",
+        "MaixCAM",
+        "INT8 quantisation"
+      ]
+    },
+    {
+      "group": {
+        "en": "Sensing & electronics",
+        "fr": "Capteurs et électronique",
+        "ar": "الحساسات والإلكترونيات"
+      },
+      "items": [
+        "RealSense RGB-D",
+        "Thermal",
+        "LiDAR",
+        "LVDT",
+        "Strain gauges",
+        "PT100",
+        "Load cells",
+        "KiCad",
+        "SPICE",
+        "RS485 / Modbus",
+        "I²C / SPI / UART"
+      ]
+    },
+    {
+      "group": {
+        "en": "Embedded & IoT",
+        "fr": "Embarqué et IoT",
+        "ar": "الأنظمة المدمجة وإنترنت الأشياء"
+      },
+      "items": [
+        "STM32WL",
+        "ESP32",
+        "Teensy 4.1",
+        "Raspberry Pi 5",
+        "LoRa",
+        "LoRaWAN",
+        "ChirpStack",
+        "PlatformIO",
+        "Low-power design"
+      ]
+    },
+    {
+      "group": {
+        "en": "Geospatial",
+        "fr": "Géospatial",
+        "ar": "البيانات الجغرافية"
+      },
+      "items": [
+        "Photogrammetry",
+        "Point clouds",
+        "DEM / DSM",
+        "QGIS",
+        "ArcGIS",
+        "PostGIS",
+        "GeoPandas",
+        "Rasterio",
+        "GDAL",
+        "Sentinel-2",
+        "Landsat",
+        "NDVI"
+      ]
+    },
+    {
+      "group": {
+        "en": "Software",
+        "fr": "Logiciel",
+        "ar": "البرمجيات"
+      },
+      "items": [
+        "Python",
+        "C / C++",
+        "R",
+        "MATLAB",
+        "Docker",
+        "Git",
+        "PySide6",
+        "Web apps"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "year": "2021",
+      "text": {
+        "en": "Master's in Computer Science: Intelligent Systems for Knowledge Extraction, University of Ghardaïa",
+        "fr": "Master en informatique : Systèmes intelligents pour l'extraction des connaissances, Université de Ghardaïa",
+        "ar": "ماستر في الإعلام الآلي: الأنظمة الذكية لاستخراج المعرفة، جامعة غرداية"
+      }
+    }
+  ],
+  "talks": [
+    {
+      "year": "2024",
+      "text": {
+        "en": "Invited talk: “CTC: Toward Smart Civil Engineering and Environmental Monitoring”, Université Salah Boubnider Constantine 3",
+        "fr": "Conférence invitée : « CTC : vers un génie civil intelligent et la surveillance environnementale », Université Salah Boubnider Constantine 3",
+        "ar": "محاضرة بدعوة: «CTC: نحو هندسة مدنية ذكية ومراقبة بيئية»، جامعة صالح بوبنيدر قسنطينة 3"
+      }
+    },
+    {
+      "year": "2025",
+      "text": {
+        "en": "University teaching in M'sila: Advanced Algorithms and Artificial Intelligence",
+        "fr": "Enseignement universitaire à M'sila : algorithmique avancée et intelligence artificielle",
+        "ar": "تدريس جامعي في المسيلة: الخوارزميات المتقدمة والذكاء الاصطناعي"
+      }
+    },
+    {
+      "year": "2026",
+      "text": {
+        "en": "Critical technical report on Algeria's National AI Strategy 2026–2029, written for CTC management",
+        "fr": "Rapport technique critique sur la Stratégie nationale de l'IA 2026–2029, rédigé pour la direction du CTC",
+        "ar": "تقرير تقني نقدي حول الاستراتيجية الوطنية للذكاء الاصطناعي 2026–2029، موجّه لإدارة CTC"
+      }
+    }
+  ],
+  "languages": {
+    "en": "Arabic (native) · English (fluent) · French (professional)",
+    "fr": "Arabe (langue maternelle) · Anglais (courant) · Français (professionnel)",
+    "ar": "العربية (اللغة الأم) · الإنجليزية (بطلاقة) · الفرنسية (مستوى مهني)"
+  },
+  "downloads": [],
+  "ui": {
+    "nav_work": {
+      "en": "Work",
+      "fr": "Projets",
+      "ar": "الأعمال"
+    },
+    "nav_about": {
+      "en": "About",
+      "fr": "Profil",
+      "ar": "نبذة"
+    },
+    "nav_path": {
+      "en": "Path",
+      "fr": "Parcours",
+      "ar": "المسار"
+    },
+    "nav_contact": {
+      "en": "Contact",
+      "fr": "Contact",
+      "ar": "تواصل"
+    },
+    "scroll": {
+      "en": "Scroll",
+      "fr": "Défiler",
+      "ar": "مرّر"
+    },
+    "selected_work": {
+      "en": "Selected work",
+      "fr": "Projets choisis",
+      "ar": "أعمال مختارة"
+    },
+    "all": {
+      "en": "All",
+      "fr": "Tous",
+      "ar": "الكل"
+    },
+    "cat_robotics": {
+      "en": "Robotics",
+      "fr": "Robotique",
+      "ar": "روبوتات"
+    },
+    "cat_uav": {
+      "en": "UAV",
+      "fr": "Drones",
+      "ar": "درونات"
+    },
+    "cat_ai": {
+      "en": "AI",
+      "fr": "IA",
+      "ar": "ذكاء اصطناعي"
+    },
+    "cat_iot": {
+      "en": "IoT",
+      "fr": "IoT",
+      "ar": "إنترنت الأشياء"
+    },
+    "cat_civil": {
+      "en": "Civil engineering",
+      "fr": "Génie civil",
+      "ar": "هندسة مدنية"
+    },
+    "cat_aerospace": {
+      "en": "Aerospace",
+      "fr": "Aérospatial",
+      "ar": "فضاء"
+    },
+    "cat_research": {
+      "en": "Research",
+      "fr": "Recherche",
+      "ar": "بحث"
+    },
+    "open": {
+      "en": "Open case study",
+      "fr": "Voir le projet",
+      "ar": "افتح المشروع"
+    },
+    "role": {
+      "en": "Role",
+      "fr": "Rôle",
+      "ar": "الدور"
+    },
+    "org": {
+      "en": "Context",
+      "fr": "Cadre",
+      "ar": "الإطار"
+    },
+    "years": {
+      "en": "Period",
+      "fr": "Période",
+      "ar": "الفترة"
+    },
+    "stack": {
+      "en": "Tools & tech",
+      "fr": "Outils et technologies",
+      "ar": "الأدوات والتقنيات"
+    },
+    "gallery": {
+      "en": "Gallery",
+      "fr": "Galerie",
+      "ar": "المعرض"
+    },
+    "close": {
+      "en": "Close",
+      "fr": "Fermer",
+      "ar": "إغلاق"
+    },
+    "next": {
+      "en": "Next project",
+      "fr": "Projet suivant",
+      "ar": "المشروع التالي"
+    },
+    "prev": {
+      "en": "Previous",
+      "fr": "Précédent",
+      "ar": "السابق"
+    },
+    "about_title": {
+      "en": "About",
+      "fr": "Profil",
+      "ar": "نبذة عني"
+    },
+    "path_title": {
+      "en": "Path",
+      "fr": "Parcours",
+      "ar": "المسار"
+    },
+    "skills_title": {
+      "en": "Toolbox",
+      "fr": "Boîte à outils",
+      "ar": "صندوق الأدوات"
+    },
+    "edu_title": {
+      "en": "Education",
+      "fr": "Formation",
+      "ar": "التكوين"
+    },
+    "talks_title": {
+      "en": "Talks, teaching, reports",
+      "fr": "Conférences, enseignement, rapports",
+      "ar": "محاضرات وتدريس وتقارير"
+    },
+    "lang_title": {
+      "en": "Languages",
+      "fr": "Langues",
+      "ar": "اللغات"
+    },
+    "contact_title": {
+      "en": "Let's build something that works in the field.",
+      "fr": "Construisons quelque chose qui fonctionne sur le terrain.",
+      "ar": "لنبنِ معاً شيئاً يعمل في الميدان."
+    },
+    "contact_sub": {
+      "en": "Research collaborations, PhD opportunities, engineering projects.",
+      "fr": "Collaborations de recherche, opportunités de doctorat, projets d'ingénierie.",
+      "ar": "تعاون بحثي، فرص دكتوراه، مشاريع هندسية."
+    },
+    "download": {
+      "en": "Download",
+      "fr": "Télécharger",
+      "ar": "تحميل"
+    },
+    "projects_count": {
+      "en": "projects",
+      "fr": "projets",
+      "ar": "مشاريع"
+    },
+    "media_count": {
+      "en": "media",
+      "fr": "médias",
+      "ar": "وسائط"
+    },
+    "footer": {
+      "en": "All photos, videos and results come from my own projects.",
+      "fr": "Toutes les photos, vidéos et résultats proviennent de mes propres projets.",
+      "ar": "كل الصور والفيديوهات والنتائج من مشاريعي الخاصة."
+    }
+  }
+}

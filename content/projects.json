@@ -1,0 +1,1088 @@
+[
+  {
+    "id": "misbar",
+    "featured": true,
+    "years": "2022 – 2025",
+    "categories": [
+      "robotics",
+      "ai"
+    ],
+    "cover": "media/misbar_descent.jpg",
+    "preview": "media/misbar_descent.mp4",
+    "title": {
+      "en": "MISBAR",
+      "fr": "MISBAR",
+      "ar": "مِسبار"
+    },
+    "tagline": {
+      "en": "A cable-driven robot that inspects 80 m concrete grain silos for cracks, with no one entering the cell",
+      "fr": "Un robot à câbles qui inspecte les fissures dans des silos à grains en béton de 80 m, sans que personne n'entre dans la cellule",
+      "ar": "روبوت يعمل بالكوابل يفحص الشقوق داخل صوامع حبوب خرسانية بعمق 80 م دون أن يدخل أحد إلى الخلية"
+    },
+    "org": {
+      "en": "CTC: National Technical Control Organization for Construction",
+      "fr": "CTC : Organisme National de Contrôle Technique de la Construction",
+      "ar": "CTC: الهيئة الوطنية للمراقبة التقنية للبناء"
+    },
+    "role": {
+      "en": "Project lead: system design, electronics, AI, field tests",
+      "fr": "Chef de projet : conception système, électronique, IA, essais terrain",
+      "ar": "قائد المشروع: تصميم النظام، الإلكترونيات، الذكاء الاصطناعي، الاختبارات الميدانية"
+    },
+    "stack": [],
+    "metrics": [
+      {
+        "value": 80,
+        "unit": "m",
+        "label": {
+          "en": "inspection depth",
+          "fr": "profondeur d'inspection",
+          "ar": "عمق الفحص"
+        }
+      },
+      {
+        "value": 4,
+        "unit": "",
+        "label": {
+          "en": "synchronised cables",
+          "fr": "câbles synchronisés",
+          "ar": "كوابل متزامنة"
+        }
+      },
+      {
+        "value": 0,
+        "unit": "",
+        "label": {
+          "en": "people inside the cell",
+          "fr": "personne dans la cellule",
+          "ar": "أشخاص داخل الخلية"
+        }
+      },
+      {
+        "value": 2,
+        "unit": "",
+        "label": {
+          "en": "field sites (Annaba, Boumerdès)",
+          "fr": "sites d'essai (Annaba, Boumerdès)",
+          "ar": "موقعا اختبار (عنابة، بومرداس)"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "MISBAR is a cable-suspended robot that inspects the inside of 80 m deep concrete grain silos without anyone entering the cell. A sensor head is lowered from the top opening and films the whole wall, then an AI model detects cracks and places them on a map of the wall that engineers use for their reports. Version 1.0 was field-tested in Annaba and Boumerdès in 2023, and version 2.0 is being designed from those results.",
+          "fr": "MISBAR est un robot suspendu à des câbles qui inspecte l'intérieur de silos à grains en béton de 80 m de profondeur, sans que personne n'entre dans la cellule. Une tête de capteurs descend depuis l'ouverture supérieure et filme toute la paroi, puis un modèle d'IA détecte les fissures et les place sur une carte de la paroi exploitée par les ingénieurs. La version 1.0 a été testée sur le terrain à Annaba et à Boumerdès en 2023, et la version 2.0 est conçue à partir de ces résultats.",
+          "ar": "مسبار روبوت معلّق بالكوابل يفحص داخل صوامع حبوب خرسانية بعمق 80 م دون أن يدخل أحد إلى الخلية. ينزل رأس الاستشعار من الفتحة العلوية ويصوّر الجدار كاملاً، ثم يكشف نموذج ذكاء اصطناعي الشقوق ويضعها على خريطة للجدار يعتمد عليها المهندسون في تقاريرهم. اختُبرت النسخة 1.0 ميدانياً في عنابة وبومرداس عام 2023، وتُصمَّم النسخة 2.0 انطلاقاً من نتائجها."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/misbar_descent.mp4",
+        "poster": "media/misbar_descent.jpg",
+        "caption": {
+          "en": "The lit sensor head descending into a silo cell",
+          "fr": "La tête de capteurs éclairée descend dans une cellule",
+          "ar": "رأس الاستشعار المضاء ينزل داخل خلية الصومعة"
+        }
+      },
+      {
+        "type": "video",
+        "src": "media/silo38_ai.mp4",
+        "poster": "media/silo38_ai.jpg",
+        "caption": {
+          "en": "Silo no. 38: AI crack detection with a depth scale, 90°–180°",
+          "fr": "Silo n° 38 : détection IA des fissures avec échelle de profondeur, 90°–180°",
+          "ar": "الصومعة رقم 38: كشف الشقوق بالذكاء الاصطناعي مع سلّم العمق، من 90° إلى 180°"
+        }
+      },
+      {
+        "type": "video",
+        "src": "media/misbar_rig.mp4",
+        "poster": "media/misbar_rig.jpg",
+        "caption": {
+          "en": "Setting up the four-cable frame over the cell opening",
+          "fr": "Installation du cadre à quatre câbles sur l'ouverture",
+          "ar": "تركيب الإطار ذي الكوابل الأربعة فوق فتحة الخلية"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/misbar_bench.jpg",
+        "caption": {
+          "en": "Sensor head on the bench",
+          "fr": "La tête de capteurs sur le banc",
+          "ar": "رأس الاستشعار على طاولة الاختبار"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/misbar_field.jpg",
+        "caption": {
+          "en": "Field test, Annaba port silos (2023)",
+          "fr": "Essai terrain, silos du port d'Annaba (2023)",
+          "ar": "اختبار ميداني، صوامع ميناء عنابة (2023)"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/misbar_descent.jpg",
+        "caption": {
+          "en": "Descent into the cell",
+          "fr": "Descente dans la cellule",
+          "ar": "النزول داخل الخلية"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/crack_seg.jpg",
+        "caption": {
+          "en": "Training data for crack segmentation",
+          "fr": "Données d'entraînement pour la segmentation des fissures",
+          "ar": "بيانات تدريب نموذج تقسيم الشقوق"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/silo38_crack.jpg",
+        "caption": {
+          "en": "Unrolled wall view with depth scale",
+          "fr": "Vue déroulée de la paroi avec échelle de profondeur",
+          "ar": "منظر مفرود للجدار مع سلّم العمق"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/silo_inside.jpg",
+        "caption": {
+          "en": "Inside the silo structure",
+          "fr": "À l'intérieur de la structure du silo",
+          "ar": "داخل هيكل الصومعة"
+        }
+      }
+    ]
+  },
+  {
+    "id": "crack-monitoring",
+    "featured": true,
+    "years": "2025 – 2026",
+    "categories": [
+      "iot",
+      "civil"
+    ],
+    "cover": "media/crack_pcb.jpg",
+    "preview": "media/crack_network.mp4",
+    "title": {
+      "en": "Wireless crack monitoring",
+      "fr": "Surveillance sans fil des fissures",
+      "ar": "مراقبة الشقوق لاسلكياً"
+    },
+    "tagline": {
+      "en": "Battery-powered LoRaWAN nodes that tell real structural movement apart from thermal expansion",
+      "fr": "Des nœuds LoRaWAN sur batterie qui distinguent le vrai mouvement structurel de la dilatation thermique",
+      "ar": "عُقد LoRaWAN تعمل بالبطارية تميّز الحركة الحقيقية للبناء عن التمدد الحراري"
+    },
+    "org": {
+      "en": "CTC",
+      "fr": "CTC",
+      "ar": "CTC"
+    },
+    "role": {
+      "en": "System and hardware designer",
+      "fr": "Concepteur système et matériel",
+      "ar": "مصمم النظام والعتاد"
+    },
+    "stack": [],
+    "metrics": [
+      {
+        "value": 15,
+        "unit": "min",
+        "label": {
+          "en": "measurement interval",
+          "fr": "intervalle de mesure",
+          "ar": "الفاصل بين القياسات"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "A network of small battery-powered sensors fixed across cracks in buildings. They measure crack opening and temperature automatically and send the readings wirelessly to a dashboard, so engineers can see whether a crack is really growing or only moving with the seasons, without visiting the site.",
+          "fr": "Un réseau de petits capteurs sur batterie fixés de part et d'autre des fissures des bâtiments. Ils mesurent automatiquement l'ouverture de la fissure et la température, et envoient les données sans fil vers un tableau de bord : les ingénieurs savent ainsi si une fissure évolue réellement ou si elle suit seulement les saisons, sans se déplacer sur le site.",
+          "ar": "شبكة من حساسات صغيرة تعمل بالبطارية تُثبَّت على الشقوق في المباني. تقيس تلقائياً اتساع الشق والحرارة، وترسل القراءات لاسلكياً إلى لوحة عرض، فيعرف المهندسون هل الشق يتّسع فعلاً أم يتحرك فقط مع تغير الفصول، دون التنقل إلى الموقع."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/crack_network.mp4",
+        "poster": "media/crack_network.jpg",
+        "caption": {
+          "en": "How the network works on a building",
+          "fr": "Fonctionnement du réseau sur un bâtiment",
+          "ar": "طريقة عمل الشبكة على مبنى"
+        }
+      },
+      {
+        "type": "video",
+        "src": "media/crack_node.mp4",
+        "poster": "media/crack_node.jpg",
+        "caption": {
+          "en": "Sensor node",
+          "fr": "Nœud capteur",
+          "ar": "عقدة الاستشعار"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/crack_pcb.jpg",
+        "caption": {
+          "en": "Sensor node board",
+          "fr": "Carte du nœud capteur",
+          "ar": "لوحة عقدة الاستشعار"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/crack_device.jpg",
+        "caption": {
+          "en": "First prototype",
+          "fr": "Premier prototype",
+          "ar": "النموذج الأول"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/crack_block.jpg",
+        "caption": {
+          "en": "System architecture",
+          "fr": "Architecture du système",
+          "ar": "معمارية النظام"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/crack_dash.jpg",
+        "caption": {
+          "en": "Monitoring dashboard at CTC",
+          "fr": "Tableau de bord au CTC",
+          "ar": "لوحة المراقبة في CTC"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/crack_ai_pipeline.jpg",
+        "caption": {
+          "en": "Planned crack-growth prediction pipeline",
+          "fr": "Chaîne prévue de prédiction de l'évolution",
+          "ar": "مسار التنبؤ بتطور الشقوق (مخطط)"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ctc-dm",
+    "featured": true,
+    "years": "2022 – 2026",
+    "categories": [
+      "uav",
+      "civil"
+    ],
+    "cover": "media/map_3d.jpg",
+    "preview": "media/ctcdm_3d.mp4",
+    "title": {
+      "en": "CTC-DM: drone mapping",
+      "fr": "CTC-DM : cartographie par drone",
+      "ar": "CTC-DM: المسح بالدرون"
+    },
+    "tagline": {
+      "en": "From drone photos to measurable 3D models of buildings and construction sites",
+      "fr": "Des photos de drone aux modèles 3D mesurables des bâtiments et des chantiers",
+      "ar": "من صور الدرون إلى نماذج ثلاثية الأبعاد قابلة للقياس للمباني وورشات البناء"
+    },
+    "org": {
+      "en": "CTC",
+      "fr": "CTC",
+      "ar": "CTC"
+    },
+    "role": {
+      "en": "Platform designer, pilot, photogrammetry and GIS",
+      "fr": "Concepteur de la plateforme, pilote, photogrammétrie et SIG",
+      "ar": "مصمم المنصة، طيار، معالجة المسح التصويري ونظم المعلومات الجغرافية"
+    },
+    "stack": [],
+    "metrics": [
+      {
+        "value": 1.8,
+        "unit": "cm/px",
+        "label": {
+          "en": "ground resolution",
+          "fr": "résolution au sol",
+          "ar": "الدقة الأرضية"
+        }
+      },
+      {
+        "value": 6,
+        "unit": "",
+        "label": {
+          "en": "output products",
+          "fr": "produits livrés",
+          "ar": "أنواع المخرجات"
+        }
+      },
+      {
+        "value": 2024,
+        "unit": "",
+        "label": {
+          "en": "invited talk, Constantine 3",
+          "fr": "conférence invitée, Constantine 3",
+          "ar": "محاضرة بدعوة، قسنطينة 3"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "CTC-DM brings drone surveying into the technical control of construction. I set up CTC's UAV laboratory and built the full workflow, from flight planning to measurable deliverables: orthophotos, elevation models and textured 3D models of buildings and sites. It has been used on university campuses and construction sites, and I presented it as an invited talk at Constantine 3 University in 2024.",
+          "fr": "CTC-DM intègre le levé par drone dans le contrôle technique de la construction. J'ai créé le laboratoire drones du CTC et mis en place toute la chaîne, de la planification des vols aux livrables mesurables : orthophotos, modèles d'élévation et modèles 3D texturés des bâtiments et des chantiers. La plateforme a servi sur des campus universitaires et des chantiers, et je l'ai présentée lors d'une conférence invitée à l'Université Constantine 3 en 2024.",
+          "ar": "تُدخل منصة CTC-DM المسح بالدرون إلى الرقابة التقنية للبناء. أسّست مخبر الدرونات في CTC وبنيت سلسلة العمل كاملة، من تخطيط الطيران إلى مخرجات قابلة للقياس: صور جوية مصححة، ونماذج ارتفاع، ونماذج ثلاثية الأبعاد للمباني والورشات. استُعملت في حرم جامعية وورشات بناء، وقدّمتها في محاضرة بدعوة في جامعة قسنطينة 3 عام 2024."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/ctcdm_3d.mp4",
+        "poster": "media/ctcdm_3d.jpg",
+        "caption": {
+          "en": "3D model of a university campus in the CTC-DM viewer",
+          "fr": "Modèle 3D d'un campus dans la visionneuse CTC-DM",
+          "ar": "نموذج ثلاثي الأبعاد لحرم جامعي في عارض CTC-DM"
+        }
+      },
+      {
+        "type": "video",
+        "src": "media/wall_inspection.mp4",
+        "poster": "media/wall_inspection.jpg",
+        "caption": {
+          "en": "Close-range drone flight along a concrete wall",
+          "fr": "Vol rapproché le long d'une paroi en béton",
+          "ar": "طيران قريب بمحاذاة جدار خرساني"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/map_3d.jpg",
+        "caption": {
+          "en": "Photogrammetric 3D model",
+          "fr": "Modèle 3D photogrammétrique",
+          "ar": "نموذج ثلاثي الأبعاد بالمسح التصويري"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/map_mesh.jpg",
+        "caption": {
+          "en": "Textured 3D mesh",
+          "fr": "Maillage 3D texturé",
+          "ar": "نموذج ثلاثي الأبعاد مكسوّ"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/map_dem.jpg",
+        "caption": {
+          "en": "Digital elevation model",
+          "fr": "Modèle numérique d'élévation",
+          "ar": "نموذج الارتفاع الرقمي"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/map_ortho.jpg",
+        "caption": {
+          "en": "Very-high-resolution orthophoto",
+          "fr": "Orthophoto très haute résolution",
+          "ar": "صورة جوية مصححة عالية الدقة جداً"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/map_contours.jpg",
+        "caption": {
+          "en": "Contour extraction",
+          "fr": "Extraction des courbes de niveau",
+          "ar": "استخراج خطوط الكنتور"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/map_webapp_gcp.jpg",
+        "caption": {
+          "en": "Web app: ground control points",
+          "fr": "Application web : points de contrôle",
+          "ar": "تطبيق الويب: نقاط التحكم الأرضية"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/ctcdm_workplan.jpg",
+        "caption": {
+          "en": "Platform workflow",
+          "fr": "Flux de travail de la plateforme",
+          "ar": "سير عمل المنصة"
+        }
+      }
+    ]
+  },
+  {
+    "id": "ctc-fleet",
+    "featured": false,
+    "years": "2022 – 2025",
+    "categories": [
+      "uav"
+    ],
+    "cover": "media/ctc04_hexa.jpg",
+    "preview": "media/drone_flight.mp4",
+    "title": {
+      "en": "CTC UAV fleet: build and upgrade",
+      "fr": "Flotte de drones du CTC : construction et mise à niveau",
+      "ar": "أسطول درونات CTC: البناء والترقية"
+    },
+    "tagline": {
+      "en": "Diagnosing unstable multirotors from first principles and rebuilding their propulsion",
+      "fr": "Diagnostiquer des multirotors instables à partir des principes physiques et refaire leur propulsion",
+      "ar": "تشخيص درونات غير مستقرة انطلاقاً من المبادئ الفيزيائية وإعادة بناء منظومة الدفع"
+    },
+    "org": {
+      "en": "CTC",
+      "fr": "CTC",
+      "ar": "CTC"
+    },
+    "role": {
+      "en": "Builder, technical and budget study (CTC04)",
+      "fr": "Assemblage, étude technique et budgétaire (CTC04)",
+      "ar": "التجميع، والدراسة التقنية والمالية (CTC04)"
+    },
+    "stack": [],
+    "metrics": [
+      {
+        "value": 3,
+        "unit": "",
+        "label": {
+          "en": "airframes",
+          "fr": "cellules",
+          "ar": "هياكل"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "CTC's multirotors were unstable and short on power. I diagnosed the cause, redesigned their propulsion and rebuilt the aircraft, which now fly stably with longer endurance. The work is documented in a technical and budget study for the organisation.",
+          "fr": "Les multirotors du CTC étaient instables et manquaient de puissance. J'ai identifié la cause, repensé leur propulsion et reconstruit les appareils, qui volent désormais de façon stable avec une meilleure autonomie. Le travail est documenté dans une étude technique et budgétaire pour l'organisme.",
+          "ar": "كانت درونات CTC غير مستقرة وتنقصها القوة. شخّصت السبب، وأعدت تصميم منظومة الدفع، وأعدت بناء الدرونات، فأصبحت تطير باستقرار ولمدة أطول. ووثّقت العمل في دراسة تقنية ومالية للهيئة."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "media/drone_flight.mp4",
+        "poster": "media/drone_flight.jpg",
+        "caption": {
+          "en": "Test flight in the desert",
+          "fr": "Vol d'essai dans le désert",
+          "ar": "طيران تجريبي في الصحراء"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/ctc04_hexa.jpg",
+        "caption": {
+          "en": "Upgraded hexacopter (Dec 2025)",
+          "fr": "Hexacoptère mis à niveau (déc. 2025)",
+          "ar": "الدرون السداسي بعد الترقية (ديسمبر 2025)"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/ctc_octo.jpg",
+        "caption": {
+          "en": "Mapping octocopter",
+          "fr": "Octocoptère de cartographie",
+          "ar": "درون ثماني للمسح"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/ctc_lab.jpg",
+        "caption": {
+          "en": "CTC UAV laboratory",
+          "fr": "Laboratoire drones du CTC",
+          "ar": "مخبر الدرونات في CTC"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/ctc04_poster.jpg",
+        "caption": {
+          "en": "Outdoor UAV kit and payloads",
+          "fr": "Kit drone extérieur et charges utiles",
+          "ar": "عدة الدرون الخارجي وحمولاته"
+        }
+      }
+    ]
+  },
+  {
+    "id": "smart-press",
+    "featured": false,
+    "years": "2024",
+    "categories": [
+      "iot",
+      "civil"
+    ],
+    "cover": "media/press_test.jpg",
+    "preview": "",
+    "title": {
+      "en": "Smart compression press",
+      "fr": "Presse de compression intelligente",
+      "ar": "مكبس الضغط الذكي"
+    },
+    "tagline": {
+      "en": "Turning a traditional concrete-testing press into an instrumented, connected tool",
+      "fr": "Transformer une presse d'essai du béton classique en outil instrumenté et connecté",
+      "ar": "تحويل مكبس تقليدي لاختبار الخرسانة إلى أداة مزودة بالحساسات ومتصلة بالشبكة"
+    },
+    "org": {
+      "en": "CTC",
+      "fr": "CTC",
+      "ar": "CTC"
+    },
+    "role": {
+      "en": "Designer",
+      "fr": "Concepteur",
+      "ar": "المصمم"
+    },
+    "stack": [],
+    "metrics": [],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "I turned a traditional concrete-testing press into an instrumented, connected tool that records each test automatically and sends the results to CTC's information system. The recorded data will be used to predict material strength, and the technology will go into a press built locally.",
+          "fr": "J'ai transformé une presse d'essai du béton classique en outil instrumenté et connecté, qui enregistre automatiquement chaque essai et envoie les résultats au système d'information du CTC. Les données recueillies serviront à prédire la résistance des matériaux, et la technologie sera intégrée dans une presse fabriquée localement.",
+          "ar": "حوّلت مكبساً تقليدياً لاختبار الخرسانة إلى أداة مزودة بالحساسات ومتصلة بالشبكة، تسجّل كل اختبار تلقائياً وترسل النتائج إلى نظام معلومات CTC. ستُستعمل البيانات المسجّلة للتنبؤ بمقاومة المواد، وستُنقل التقنية إلى مكبس يُصنع محلياً."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/press_test.jpg",
+        "caption": {
+          "en": "Instrumented test on a concrete specimen",
+          "fr": "Essai instrumenté sur une éprouvette en béton",
+          "ar": "اختبار مزود بالحساسات على عينة خرسانية"
+        }
+      }
+    ]
+  },
+  {
+    "id": "fire-uav",
+    "featured": true,
+    "years": "2025 – 2026",
+    "categories": [
+      "uav",
+      "ai"
+    ],
+    "cover": "media/s500_build.jpg",
+    "preview": "",
+    "title": {
+      "en": "Fire-detection UAV with edge AI",
+      "fr": "Drone de détection d'incendie avec IA embarquée",
+      "ar": "درون كشف الحرائق بذكاء اصطناعي مدمج"
+    },
+    "tagline": {
+      "en": "On-board AI that detects fire, locates it on the ground and alerts the operator",
+      "fr": "Une IA embarquée qui détecte le feu, le localise au sol et alerte l'opérateur",
+      "ar": "ذكاء اصطناعي على متن الدرون يكشف الحريق ويحدد موقعه على الأرض وينبّه المشغّل"
+    },
+    "org": {
+      "en": "Personal R&D",
+      "fr": "R&D personnelle",
+      "ar": "بحث وتطوير شخصي"
+    },
+    "role": {
+      "en": "Sole designer: hardware, software, AI",
+      "fr": "Seul concepteur : matériel, logiciel, IA",
+      "ar": "المصمم الوحيد: العتاد والبرمجيات والذكاء الاصطناعي"
+    },
+    "stack": [],
+    "metrics": [
+      {
+        "value": 0.774,
+        "unit": "",
+        "label": {
+          "en": "mAP@0.5 (FP32)",
+          "fr": "mAP@0.5 (FP32)",
+          "ar": "mAP@0.5 (FP32)"
+        }
+      },
+      {
+        "value": 97,
+        "unit": "FPS",
+        "label": {
+          "en": "inference speed",
+          "fr": "vitesse d'inférence",
+          "ar": "سرعة الاستدلال"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "A quadcopter that detects fire and smoke on board, in real time, with a depth camera and a small AI accelerator. When it confirms a fire, it estimates its position on the ground and alerts the operator. I designed the whole system, from the airframe to the AI model.",
+          "fr": "Un quadricoptère qui détecte le feu et la fumée à bord, en temps réel, grâce à une caméra de profondeur et un petit accélérateur d'IA. Lorsqu'il confirme un feu, il estime sa position au sol et alerte l'opérateur. J'ai conçu tout le système, de la cellule au modèle d'IA.",
+          "ar": "درون رباعي يكشف النار والدخان على متنه في الوقت الحقيقي، بكاميرا عمق ومسرّع صغير للذكاء الاصطناعي. وعندما يتأكد من وجود حريق، يقدّر موقعه على الأرض وينبّه المشغّل. صمّمت النظام كاملاً، من الهيكل إلى نموذج الذكاء الاصطناعي."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/s500_build.jpg",
+        "caption": {
+          "en": "S500 airframe during assembly",
+          "fr": "Cellule S500 en cours d'assemblage",
+          "ar": "هيكل S500 أثناء التجميع"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/yolo_pred.jpg",
+        "caption": {
+          "en": "Fire and smoke detections",
+          "fr": "Détections de feu et de fumée",
+          "ar": "كشف النار والدخان"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/s500_block.jpg",
+        "caption": {
+          "en": "System block diagram",
+          "fr": "Schéma bloc du système",
+          "ar": "المخطط الكتلي للنظام"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/s500_payload.jpg",
+        "caption": {
+          "en": "AI payload wiring",
+          "fr": "Câblage de la charge IA",
+          "ar": "توصيل حمولة الذكاء الاصطناعي"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/hailo.jpg",
+        "caption": {
+          "en": "Model accuracy and speed",
+          "fr": "Précision et vitesse du modèle",
+          "ar": "دقة النموذج وسرعته"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/yolo_curves.jpg",
+        "caption": {
+          "en": "Training curves",
+          "fr": "Courbes d'entraînement",
+          "ar": "منحنيات التدريب"
+        }
+      }
+    ]
+  },
+  {
+    "id": "itri-space",
+    "featured": true,
+    "years": "2021 – 2026",
+    "categories": [
+      "aerospace"
+    ],
+    "cover": "media/rocket_hotfire.jpg",
+    "preview": "media/rocket_hotfire.mp4",
+    "title": {
+      "en": "ITRI Space: liquid rocket engine",
+      "fr": "ITRI Space : moteur-fusée à ergols liquides",
+      "ar": "ITRI Space: محرك صاروخي بالوقود السائل"
+    },
+    "tagline": {
+      "en": "A self-funded liquid-propellant engine, hot-fired in the desert, and the test-bench electronics behind it",
+      "fr": "Un moteur à ergols liquides autofinancé, testé à feu dans le désert, et l'électronique du banc d'essai",
+      "ar": "محرك بالوقود السائل بتمويل ذاتي، اختُبر بالإشعال في الصحراء، مع إلكترونيات منصة الاختبار"
+    },
+    "org": {
+      "en": "ITRI Space (formerly DZ Aerospace)",
+      "fr": "ITRI Space (ex-DZ Aerospace)",
+      "ar": "ITRI Space (سابقاً DZ Aerospace)"
+    },
+    "role": {
+      "en": "Co-founder, R&D lead, test-bench electronics designer",
+      "fr": "Cofondateur, responsable R&D, concepteur de l'électronique du banc",
+      "ar": "مؤسس مشارك، مسؤول البحث والتطوير، مصمم إلكترونيات منصة الاختبار"
+    },
+    "stack": [],
+    "metrics": [
+      {
+        "value": 2021,
+        "unit": "",
+        "label": {
+          "en": "project start",
+          "fr": "début du projet",
+          "ar": "بداية المشروع"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "A self-funded effort, started in 2021, to build a liquid-propellant rocket engine in Algeria, as a first step toward a small launcher for nanosatellites. With a small team I designed and machined the engine and built its test stand and measurement electronics. The engine was hot-fired at a desert test site in December 2025.",
+          "fr": "Une initiative autofinancée, lancée en 2021, pour construire un moteur-fusée à ergols liquides en Algérie, première étape vers un petit lanceur de nanosatellites. Avec une petite équipe, j'ai conçu et usiné le moteur et construit son banc d'essai et son électronique de mesure. Le moteur a été mis à feu sur un site désertique en décembre 2025.",
+          "ar": "مبادرة بتمويل ذاتي بدأت عام 2021 لبناء محرك صاروخي بالوقود السائل في الجزائر، خطوةً أولى نحو صاروخ صغير لإطلاق الأقمار النانوية. صمّمت مع فريق صغير المحرك وصنعناه، وبنينا منصة اختباره وإلكترونيات القياس. وأُشعل المحرك في موقع اختبار صحراوي في ديسمبر 2025."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "youtube",
+        "id": "i1IEpz2dKWg",
+        "caption": {
+          "en": "DZ Aerospace: Algeria's first step toward space (full video on YouTube)",
+          "fr": "DZ Aerospace : le premier pas algérien vers l'espace (vidéo complète sur YouTube)",
+          "ar": "DZ Aerospace: الخطوة الجزائرية الأولى نحو الفضاء (فيديو كامل على YouTube)"
+        }
+      },
+      {
+        "type": "video",
+        "src": "media/rocket_hotfire.mp4",
+        "poster": "media/rocket_hotfire.jpg",
+        "caption": {
+          "en": "Hot-fire test on the horizontal stand, desert site, 21 Dec 2025",
+          "fr": "Essai à feu sur le banc horizontal, site désertique, 21 déc. 2025",
+          "ar": "اختبار إشعال على المنصة الأفقية، موقع صحراوي، 21 ديسمبر 2025"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/rocket_work.jpg",
+        "caption": {
+          "en": "The team at the test stand (April 2025)",
+          "fr": "L'équipe devant le banc d'essai (avril 2025)",
+          "ar": "الفريق أمام منصة الاختبار (أفريل 2025)"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/rocket_field.jpg",
+        "caption": {
+          "en": "Horizontal stand at the desert site",
+          "fr": "Banc horizontal sur le site désertique",
+          "ar": "المنصة الأفقية في الموقع الصحراوي"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/rocket_engine1.jpg",
+        "caption": {
+          "en": "Engine and feed lines on the vertical stand",
+          "fr": "Moteur et lignes d'alimentation sur le banc vertical",
+          "ar": "المحرك وخطوط التغذية على المنصة العمودية"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/rocket_engine2.jpg",
+        "caption": {
+          "en": "Tanks and plumbing",
+          "fr": "Réservoirs et tuyauterie",
+          "ar": "الخزانات والأنابيب"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/rocket_nozzle.jpg",
+        "caption": {
+          "en": "Machined chamber / nozzle part",
+          "fr": "Pièce de chambre / tuyère usinée",
+          "ar": "قطعة غرفة الاحتراق والفوهة بعد التشغيل"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/rocket_stand_diag.jpg",
+        "caption": {
+          "en": "Static test platform layout",
+          "fr": "Plan du banc d'essai statique",
+          "ar": "مخطط منصة الاختبار الثابتة"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/daq_g.jpg",
+        "caption": {
+          "en": "Test-bench measurement board",
+          "fr": "Carte de mesure du banc d'essai",
+          "ar": "لوحة القياس لمنصة الاختبار"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/rocket_avionics.jpg",
+        "caption": {
+          "en": "Electronics development",
+          "fr": "Développement de l'électronique",
+          "ar": "تطوير الإلكترونيات"
+        }
+      }
+    ]
+  },
+  {
+    "id": "safety-iot",
+    "featured": false,
+    "years": "2026",
+    "categories": [
+      "iot",
+      "ai"
+    ],
+    "cover": "media/ppe_helmet.jpg",
+    "preview": "",
+    "title": {
+      "en": "Smart PPE helmet and gas detection",
+      "fr": "Casque EPI intelligent et détection de gaz",
+      "ar": "خوذة السلامة الذكية وكشف الغاز"
+    },
+    "tagline": {
+      "en": "Wearable vision and gas sensing for construction and tunnel workers, plus fixed LoRaWAN nodes for industrial sites",
+      "fr": "Vision et détection de gaz portables pour les ouvriers du BTP et des tunnels, et nœuds LoRaWAN fixes pour les sites industriels",
+      "ar": "رؤية حاسوبية وكشف غاز محمولان لعمال البناء والأنفاق، وعُقد LoRaWAN ثابتة للمواقع الصناعية"
+    },
+    "org": {
+      "en": "R&D",
+      "fr": "R&D",
+      "ar": "بحث وتطوير"
+    },
+    "role": {
+      "en": "Designer: hardware, enclosures, AI",
+      "fr": "Concepteur : matériel, boîtiers, IA",
+      "ar": "المصمم: العتاد والعلب والذكاء الاصطناعي"
+    },
+    "stack": [],
+    "metrics": [
+      {
+        "value": 3300,
+        "unit": "",
+        "label": {
+          "en": "training images (merged PPE dataset)",
+          "fr": "images d'entraînement (jeu EPI fusionné)",
+          "ar": "صورة تدريب (بيانات معدات الوقاية المدمجة)"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "A smart safety helmet for construction and tunnel workers that checks protective equipment with on-board vision and warns about dangerous gases, plus fixed wireless gas sensors for industrial sites. Both are working prototypes.",
+          "fr": "Un casque de sécurité intelligent pour les ouvriers du BTP et des tunnels, qui vérifie les équipements de protection par vision embarquée et alerte en cas de gaz dangereux, ainsi que des capteurs de gaz fixes sans fil pour les sites industriels. Ce sont des prototypes fonctionnels.",
+          "ar": "خوذة سلامة ذكية لعمال البناء والأنفاق تتحقق من معدات الوقاية برؤية حاسوبية مدمجة وتنبّه عند وجود غازات خطرة، إضافة إلى حساسات غاز ثابتة لاسلكية للمواقع الصناعية. كلاهما نموذج أولي يعمل."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/ppe_helmet.jpg",
+        "caption": {
+          "en": "Helmet with vision and gas units",
+          "fr": "Casque avec unités vision et gaz",
+          "ar": "الخوذة مع وحدتي الرؤية والغاز"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/ppe_vision.jpg",
+        "caption": {
+          "en": "Vision unit, exploded view",
+          "fr": "Unité vision, vue éclatée",
+          "ar": "وحدة الرؤية، منظر مفكك"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/ppe_sensor.jpg",
+        "caption": {
+          "en": "Sensor unit, exploded view",
+          "fr": "Unité capteurs, vue éclatée",
+          "ar": "وحدة الحساسات، منظر مفكك"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/gas_node.jpg",
+        "caption": {
+          "en": "Wireless gas sensor node",
+          "fr": "Nœud capteur de gaz sans fil",
+          "ar": "عقدة لاسلكية لكشف الغاز"
+        }
+      }
+    ]
+  },
+  {
+    "id": "geo-ai",
+    "featured": false,
+    "years": "2021 – 2026",
+    "categories": [
+      "ai",
+      "iot"
+    ],
+    "cover": "media/npk_probe.jpg",
+    "preview": "",
+    "title": {
+      "en": "AI for agriculture and geospatial data",
+      "fr": "IA pour l'agriculture et les données géospatiales",
+      "ar": "الذكاء الاصطناعي للزراعة والبيانات الجغرافية"
+    },
+    "tagline": {
+      "en": "From counting livestock in drone images to predicting soil properties across a region",
+      "fr": "Du comptage du bétail sur images de drone à la prédiction des propriétés du sol à l'échelle d'une région",
+      "ar": "من عدّ المواشي في صور الدرون إلى التنبؤ بخصائص التربة على مستوى منطقة كاملة"
+    },
+    "org": {
+      "en": "University of Ghardaïa · R&D",
+      "fr": "Université de Ghardaïa · R&D",
+      "ar": "جامعة غرداية · بحث وتطوير"
+    },
+    "role": {
+      "en": "Researcher and developer",
+      "fr": "Chercheur et développeur",
+      "ar": "باحث ومطور"
+    },
+    "stack": [],
+    "metrics": [
+      {
+        "value": 7,
+        "unit": "",
+        "label": {
+          "en": "ML models compared (soil)",
+          "fr": "modèles ML comparés (sol)",
+          "ar": "نماذج تعلم آلي قورنت (التربة)"
+        }
+      },
+      {
+        "value": 2021,
+        "unit": "",
+        "label": {
+          "en": "national agricultural census",
+          "fr": "recensement général agricole",
+          "ar": "الإحصاء العام للفلاحة"
+        }
+      }
+    ],
+    "sections": [
+      {
+        "h": {
+          "en": "Overview",
+          "fr": "En bref",
+          "ar": "نظرة عامة"
+        },
+        "p": {
+          "en": "My master's thesis used AI to detect and count sheep in drone images for the 2021 national agricultural census. I have since worked on soil: a handheld probe that measures nutrients in the field, satellite indices, and machine-learning maps of soil properties for the Ghardaïa region.",
+          "fr": "Mon mémoire de master utilisait l'IA pour détecter et compter les moutons sur des images de drone, pour le recensement agricole national de 2021. J'ai ensuite travaillé sur les sols : une sonde portable qui mesure les nutriments sur le terrain, des indices satellitaires et des cartes des propriétés du sol par apprentissage automatique pour la région de Ghardaïa.",
+          "ar": "استعملت في مذكرة الماستر الذكاء الاصطناعي لكشف الأغنام وعدّها في صور الدرون، لصالح الإحصاء الفلاحي الوطني لعام 2021. ثم عملت على التربة: مجس محمول يقيس العناصر الغذائية في الميدان، ومؤشرات الأقمار الصناعية، وخرائط لخصائص التربة بالتعلم الآلي لمنطقة غرداية."
+        }
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "media/npk_probe.jpg",
+        "caption": {
+          "en": "NPK soil probe in the field",
+          "fr": "Sonde NPK sur le terrain",
+          "ar": "مجس NPK في الميدان"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/npk_box.jpg",
+        "caption": {
+          "en": "Inside the handheld soil device",
+          "fr": "L'intérieur de l'appareil portable",
+          "ar": "داخل جهاز التربة المحمول"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/sqi_xgb.jpg",
+        "caption": {
+          "en": "XGBoost soil-parameter map, Ghardaïa",
+          "fr": "Carte XGBoost d'un paramètre du sol, Ghardaïa",
+          "ar": "خريطة XGBoost لخاصية من خصائص التربة، غرداية"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/agro_wiring.jpg",
+        "caption": {
+          "en": "Agricultural UAV wiring",
+          "fr": "Câblage du drone agricole",
+          "ar": "توصيل الدرون الزراعي"
+        }
+      }
+    ]
+  }
+]

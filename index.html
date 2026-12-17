@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Elmehdi Mehaya · Robotics, UAV, Embedded AI</title>
+<meta name="description" content="Mohammed Elmehdi Mehaya: R&amp;D engineer building inspection robots, drones, IoT sensors and embedded AI. MISBAR silo-inspection robot, crack monitoring, drone 3D mapping, fire-detection UAV swarm, liquid rocket engine.">
+<meta property="og:title" content="Mohammed Elmehdi Mehaya · Robotics, UAV, Embedded AI">
+<meta property="og:description" content="Robots, drones and sensors that go where inspectors shouldn't, and AI that makes sense of what they see.">
+<meta property="og:image" content="https://mehdi3mh.github.io/media/hero_reel.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e1013">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Noto+Kufi+Arabic:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="is-loading">
+
+<div class="loader" aria-hidden="true">
+  <div class="loader-grid"></div>
+  <div class="loader-mono"><span>SYS.BOOT</span><span class="loader-pct">000</span></div>
+  <div class="loader-bar"><i></i></div>
+</div>
+
+<header class="hdr" id="hdr">
+  <a class="brand" href="#top" aria-label="Home"><span class="brand-mark">M<i>/</i>E<i>/</i>M</span></a>
+  <nav class="nav">
+    <a href="#work" data-i18n="nav_work">Work</a>
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#path" data-i18n="nav_path">Path</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language">
+    <button data-lang="en">EN</button><button data-lang="fr">FR</button><button data-lang="ar" class="ar-btn">ع</button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <video class="hero-video" id="heroVideo" muted playsinline loop autoplay preload="auto"></video>
+    <div class="hero-shade"></div>
+    <div class="hero-grain"></div>
+    <div class="hud" aria-hidden="true">
+      <span class="c tl"></span><span class="c tr"></span><span class="c bl"></span><span class="c br"></span>
+      <div class="hud-top"><span class="rec"><i></i>REC</span><span id="hudCoord">36.7525°N · 3.0420°E</span><span id="hudClock">--:--:--</span></div>
+      <div class="hud-label"><span class="hud-bracket">[</span><span id="hudLabel">BOOT</span><span class="hud-bracket">]</span></div>
+      <div class="hud-cross"></div>
+      <div class="hud-progress" id="hudProgress"></div>
+    </div>
+    <div class="hero-inner">
+      <p class="hero-kicker mono"><span class="dot"></span><span id="heroLoc"></span></p>
+      <h1 class="hero-name" id="heroName"></h1>
+      <div class="hero-role"><span class="mono slash">//</span> <span class="role-rot" id="roleRot"></span></div>
+      <p class="hero-headline" id="heroHeadline"></p>
+    </div>
+    <a class="scroll-cue" href="#statement"><span data-i18n="scroll">Scroll</span><i></i></a>
+  </section>
+
+  <!-- STATEMENT -->
+  <section class="statement" id="statement">
+    <p class="statement-text" id="statementText"></p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <!-- MEDIA STRIP -->
+  <section class="strip" aria-hidden="true">
+    <div class="strip-row" id="stripA"></div>
+    <div class="strip-row rev" id="stripB"></div>
+  </section>
+
+  <!-- WORK -->
+  <section class="work" id="work">
+    <div class="sec-head">
+      <span class="sec-idx mono">01</span>
+      <h2 data-i18n="selected_work">Selected work</h2>
+      <span class="sec-meta mono" id="workMeta"></span>
+    </div>
+    <div class="filters" id="filters"></div>
+    <ol class="work-list" id="workList"></ol>
+    <div class="cursor-preview" id="cursorPreview"><div class="cp-inner"></div></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="sec-head">
+      <span class="sec-idx mono">02</span>
+      <h2 data-i18n="about_title">About</h2>
+    </div>
+    <div class="about-grid">
+      <figure class="about-photo rv"><img id="aboutPhoto" alt=""><figcaption class="mono" id="aboutLoc"></figcaption></figure>
+      <div class="about-body">
+        <div id="aboutText"></div>
+        <dl class="about-facts">
+          <div class="rv"><dt class="mono" data-i18n="edu_title">Education</dt><dd id="eduList"></dd></div>
+          <div class="rv"><dt class="mono" data-i18n="lang_title">Languages</dt><dd id="langList"></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- PATH -->
+  <section class="path" id="path">
+    <div class="sec-head">
+      <span class="sec-idx mono">03</span>
+      <h2 data-i18n="path_title">Path</h2>
+    </div>
+    <div class="timeline" id="timeline"><div class="tl-line"><i id="tlFill"></i></div></div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+    <div class="sec-head">
+      <span class="sec-idx mono">04</span>
+      <h2 data-i18n="skills_title">Toolbox</h2>
+    </div>
+    <div class="skill-groups" id="skillGroups"></div>
+    <div class="talks">
+      <h3 class="mono" data-i18n="talks_title">Talks, teaching, reports</h3>
+      <ul id="talkList"></ul>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <p class="contact-kicker mono" data-i18n="nav_contact">Contact</p>
+    <h2 class="contact-title" data-i18n="contact_title"></h2>
+    <p class="contact-sub" data-i18n="contact_sub"></p>
+    <a class="contact-mail" id="contactMail"></a>
+    <div class="contact-row">
+      <a class="mono" id="contactPhone"></a>
+      <span class="mono" id="contactLoc"></span>
+      <span id="downloads"></span>
+    </div>
+    <footer class="foot mono"><span>© <span id="year"></span> <span id="footName"></span></span><span data-i18n="footer"></span></footer>
+  </section>
+</main>
+
+<!-- CASE STUDY PANEL -->
+<div class="case" id="case" aria-hidden="true" role="dialog">
+  <div class="case-bar">
+    <span class="mono case-idx" id="caseIdx"></span>
+    <span class="case-bar-title" id="caseBarTitle"></span>
+    <button class="case-nav" id="casePrev" aria-label="Previous">←</button>
+    <button class="case-nav" id="caseNext" aria-label="Next">→</button>
+    <button class="case-close" id="caseClose"><span data-i18n="close">Close</span> ✕</button>
+  </div>
+  <div class="case-scroll" id="caseScroll"><article class="case-body" id="caseBody"></article></div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" aria-hidden="true">
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">←</button>
+  <figure class="lb-fig"><div class="lb-media" id="lbMedia"></div><figcaption id="lbCap" class="mono"></figcaption></figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next">→</button>
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+</div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
