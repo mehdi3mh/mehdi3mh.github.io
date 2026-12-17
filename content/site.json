@@ -345,7 +345,35 @@
     "fr": "Arabe (langue maternelle) · Anglais (courant) · Français (professionnel)",
     "ar": "العربية (اللغة الأم) · الإنجليزية (بطلاقة) · الفرنسية (مستوى مهني)"
   },
-  "downloads": [],
+  "downloads": [
+    {
+      "lang": "en",
+      "href": "docs/CV_Mehaya_EN.pdf",
+      "label": {
+        "en": "CV (PDF, English)",
+        "fr": "CV (PDF, anglais)",
+        "ar": "السيرة الذاتية (PDF، إنجليزي)"
+      }
+    },
+    {
+      "lang": "fr",
+      "href": "docs/CV_Mehaya_FR.pdf",
+      "label": {
+        "en": "CV (PDF, French)",
+        "fr": "CV (PDF, français)",
+        "ar": "السيرة الذاتية (PDF، فرنسي)"
+      }
+    },
+    {
+      "lang": "ar",
+      "href": "docs/CV_Mehaya_AR.pdf",
+      "label": {
+        "en": "CV (PDF, Arabic)",
+        "fr": "CV (PDF, arabe)",
+        "ar": "السيرة الذاتية (PDF، عربي)"
+      }
+    }
+  ],
   "ui": {
     "nav_work": {
       "en": "Work",
@@ -521,6 +549,77 @@
       "en": "All photos, videos and results come from my own projects.",
       "fr": "Toutes les photos, vidéos et résultats proviennent de mes propres projets.",
       "ar": "كل الصور والفيديوهات والنتائج من مشاريعي الخاصة."
+    },
+    "certs_title": {
+      "en": "Certificates",
+      "fr": "Certificats",
+      "ar": "الشهادات"
+    },
+    "verify": {
+      "en": "Verify on Coursera",
+      "fr": "Vérifier sur Coursera",
+      "ar": "تحقق على Coursera"
+    },
+    "qr_caption": {
+      "en": "Scan to open on your phone",
+      "fr": "Scannez pour ouvrir sur mobile",
+      "ar": "امسح الرمز لفتح الموقع على الهاتف"
     }
-  }
+  },
+  "social": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/mohammedelmehdimehaya/"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@mohammedelmehdimehaya2875"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/mohammed.mehdi.1671"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Machine Learning",
+      "title_i18n": {
+        "en": "Machine Learning",
+        "fr": "Machine Learning (apprentissage automatique)",
+        "ar": "التعلم الآلي (Machine Learning)"
+      },
+      "issuer": "Stanford Online · Coursera",
+      "date": "10/2020",
+      "url": "https://coursera.org/verify/V24KD5BFGCQ6",
+      "img": "media/cert_V24KD5BFGCQ6.jpg"
+    },
+    {
+      "title": "Neural Networks and Deep Learning",
+      "title_i18n": {
+        "en": "Neural Networks and Deep Learning",
+        "fr": "Réseaux de neurones et apprentissage profond",
+        "ar": "الشبكات العصبية والتعلم العميق"
+      },
+      "issuer": "DeepLearning.AI · Coursera",
+      "date": "03/2021",
+      "url": "https://coursera.org/verify/D2J5BMUMW972",
+      "img": "media/cert_D2J5BMUMW972.jpg"
+    },
+    {
+      "title": "Introduction to TensorFlow for AI, ML and Deep Learning",
+      "title_i18n": {
+        "en": "Introduction to TensorFlow for AI, Machine Learning and Deep Learning",
+        "fr": "Introduction à TensorFlow pour l'IA, le machine learning et le deep learning",
+        "ar": "مقدمة في TensorFlow للذكاء الاصطناعي والتعلم الآلي والتعلم العميق"
+      },
+      "issuer": "DeepLearning.AI · Coursera",
+      "date": "04/2021",
+      "url": "https://coursera.org/verify/6ENBURCVSLZA",
+      "img": "media/cert_6ENBURCVSLZA.jpg"
+    }
+  ],
+  "goatcounter": ""
 }

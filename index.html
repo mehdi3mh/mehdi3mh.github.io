@@ -31,7 +31,9 @@
     <a href="#about" data-i18n="nav_about">About</a>
     <a href="#path" data-i18n="nav_path">Path</a>
     <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <a href="#" id="navCv" class="nav-cv" target="_blank" rel="noopener">CV ↓</a>
   </nav>
+  <div class="soc soc-hdr" id="socHdr"></div>
   <div class="lang" role="group" aria-label="Language">
     <button data-lang="en">EN</button><button data-lang="fr">FR</button><button data-lang="ar" class="ar-btn">ع</button>
   </div>
@@ -122,6 +124,10 @@
       <h3 class="mono" data-i18n="talks_title">Talks, teaching, reports</h3>
       <ul id="talkList"></ul>
     </div>
+    <div class="certs" id="certs">
+      <h3 class="mono" data-i18n="certs_title">Certificates</h3>
+      <div class="cert-grid" id="certList"></div>
+    </div>
   </section>
 
   <!-- CONTACT -->
@@ -129,7 +135,13 @@
     <p class="contact-kicker mono" data-i18n="nav_contact">Contact</p>
     <h2 class="contact-title" data-i18n="contact_title"></h2>
     <p class="contact-sub" data-i18n="contact_sub"></p>
-    <a class="contact-mail" id="contactMail"></a>
+    <div class="contact-main">
+      <div>
+        <a class="contact-mail" id="contactMail"></a>
+        <div class="soc soc-big" id="socContact"></div>
+      </div>
+      <figure class="contact-qr"><img src="assets/qr.svg" alt="QR code: mehdi3mh.github.io" width="120" height="120"><figcaption class="mono" data-i18n="qr_caption">Scan to open on your phone</figcaption></figure>
+    </div>
     <div class="contact-row">
       <a class="mono" id="contactPhone"></a>
       <span class="mono" id="contactLoc"></span>

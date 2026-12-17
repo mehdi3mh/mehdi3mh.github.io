@@ -28,6 +28,13 @@
   Promise.all([fetch("content/site.json").then((r) => r.json()), fetch("content/projects.json").then((r) => r.json())])
     .then(([s, p]) => {
       SITE = s; PROJECTS = p;
+      // privacy-friendly visit counter (no cookies): set "goatcounter" in content/site.json
+      if (SITE.goatcounter && !document.getElementById("gc")) {
+        const g = document.createElement("script");
+        g.id = "gc"; g.async = true; g.src = "https://gc.zgo.at/count.js";
+        g.dataset.goatcounter = `https://${SITE.goatcounter}.goatcounter.com/count`;
+        document.head.appendChild(g);
+      }
       const saved = localStorage.getItem("lang");
       const qs = new URLSearchParams(location.search).get("lang");
       const nav = (navigator.language || "en").slice(0, 2);
@@ -180,8 +187,32 @@
     $("#downloads").innerHTML = (SITE.downloads || []).map((d) => `<a class="dl" href="${d.href}" target="_blank" rel="noopener">↓ ${esc(t(d.label))}</a>`).join(" ");
     $("#footName").textContent = name;
 
+    // social links
+    const soc = SITE.social || [];
+    $("#socHdr").innerHTML = soc.map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.label}" title="${s.label}">${ICONS[s.id] || ""}</a>`).join("");
+    $("#socContact").innerHTML = soc.map((s) => `<a href="${s.url}" target="_blank" rel="noopener">${ICONS[s.id] || ""}<span>${s.label}</span><i>↗</i></a>`).join("");
+
+    // CV link in the menu follows the language
+    const cv = (SITE.downloads || []).find((d) => d.lang === lang) || (SITE.downloads || [])[0];
+    const navCv = $("#navCv"); if (cv) { navCv.href = cv.href; navCv.style.display = ""; } else navCv.style.display = "none";
+
+    // certificates
+    $("#certList").innerHTML = (SITE.certificates || []).map((c, i) => `
+      <a class="cert rv" style="--d:${i * 0.08}s" href="${c.url}" target="_blank" rel="noopener">
+        <span class="cert-img"><img src="${c.img}" alt="${esc(c.title)}" loading="lazy"></span>
+        <span class="cert-meta mono">${esc(c.issuer)} · ${esc(c.date)}</span>
+        <span class="cert-title">${esc(t(c.title_i18n) || c.title)}</span>
+        <span class="cert-verify mono">${ui("verify")} ↗</span>
+      </a>`).join("");
+
     observeReveal();
   }
+
+  const ICONS = {
+    linkedin: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.5 8h4v16h-4V8zm7.5 0h3.8v2.2h.05c.53-1 1.83-2.2 3.77-2.2 4.03 0 4.78 2.65 4.78 6.1V24h-4v-8.1c0-1.93-.03-4.42-2.7-4.42-2.7 0-3.1 2.1-3.1 4.28V24h-4V8z"/></svg>',
+    youtube: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>',
+    facebook: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>',
+  };
 
   /* ---------------- work list ---------------- */
   const catKeys = () => ["all", ...new Set(PROJECTS.flatMap((p) => p.categories))];
