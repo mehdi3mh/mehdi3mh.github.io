@@ -283,6 +283,9 @@
           </figure>`).join("")}</div>
       </div>
       <a class="cs-next" data-next="${(i + 1) % PROJECTS.length}"><img src="${next.cover}" alt=""><div><span class="mono">${ui("next")} · ${pad2(((i + 1) % PROJECTS.length) + 1)}</span><h3>${esc(t(next.title))}</h3></div></a>`;
+    const hv = $(".cs-hero video, .cs-hero img");
+    const markPortrait = () => { const w = hv.videoWidth || hv.naturalWidth, h = hv.videoHeight || hv.naturalHeight; if (w && h) $(".cs-hero").classList.toggle("portrait", h > w); };
+    if (hv) { hv.addEventListener("loadedmetadata", markPortrait); hv.addEventListener("load", markPortrait); markPortrait(); }
     if (!keepScroll) $("#caseScroll").scrollTop = 0;
     $(".cs-next").addEventListener("click", () => openCase(+$(".cs-next").dataset.next));
     lbList = p.media;

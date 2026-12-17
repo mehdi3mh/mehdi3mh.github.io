@@ -47,7 +47,8 @@ def main():
     ap.add_argument("file", nargs="?", help="photo or video file")
     ap.add_argument("--youtube", help="YouTube video id instead of a file")
     ap.add_argument("--start", type=float, default=0, help="video: start second")
-    ap.add_argument("--duration", type=float, default=12, help="video: length in seconds (default 12)")
+    ap.add_argument("--duration", type=float, default=12, help="video: length to take from the source, in seconds (default 12)")
+    ap.add_argument("--speed", type=float, default=1, help="video: speed factor, e.g. 3 = three times faster")
     ap.add_argument("--width", type=int, default=1280, help="max width in px")
     ap.add_argument("--en", default="", help="caption in English")
     ap.add_argument("--fr", default="", help="caption in French")
@@ -83,7 +84,7 @@ def main():
                 sys.exit("ffmpeg is required for videos.")
             out = unique(stem, ".mp4")
             run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-ss", str(a.start), "-t", str(a.duration), "-i", str(src), "-an",
-                 "-vf", f"scale='min({a.width},iw)':-2:flags=lanczos,fps=30,format=yuv420p",
+                 "-vf", f"setpts=PTS/{a.speed},scale='min({a.width},iw)':-2:flags=lanczos,fps=30,format=yuv420p",
                  "-c:v", "libx264", "-preset", "slow", "-crf", "27", "-movflags", "+faststart", str(out)])
             poster = out.with_suffix(".jpg")
             run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-ss", "1", "-i", str(out), "-frames:v", "1", "-q:v", "4", str(poster)])

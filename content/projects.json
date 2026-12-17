@@ -166,6 +166,34 @@
           "fr": "À l'intérieur de la structure du silo",
           "ar": "داخل هيكل الصومعة"
         }
+      },
+      {
+        "type": "video",
+        "src": "media/misbar_vid_20230624_143139.mp4",
+        "poster": "media/misbar_vid_20230624_143139.jpg",
+        "caption": {
+          "en": "Assembling MISBAR 1.0 in the lab (June 2023)",
+          "fr": "Assemblage de MISBAR 1.0 au laboratoire (juin 2023)",
+          "ar": "تجميع مسبار 1.0 في المخبر (جوان 2023)"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/misbar_misbar.jpg",
+        "caption": {
+          "en": "MISBAR poster",
+          "fr": "Affiche MISBAR",
+          "ar": "ملصق مسبار"
+        }
+      },
+      {
+        "type": "image",
+        "src": "media/misbar_misbar_in_silo.jpg",
+        "caption": {
+          "en": "Poster: Annaba port silos and the CTC-DM platform",
+          "fr": "Affiche : silos du port d'Annaba et plateforme CTC-DM",
+          "ar": "ملصق: صوامع ميناء عنابة ومنصة CTC-DM"
+        }
       }
     ]
   },
@@ -450,6 +478,16 @@
           "fr": "Flux de travail de la plateforme",
           "ar": "سير عمل المنصة"
         }
+      },
+      {
+        "type": "video",
+        "src": "media/ctc-dm_enregistrement_2024_04_15_123010.mp4",
+        "poster": "media/ctc-dm_enregistrement_2024_04_15_123010.jpg",
+        "caption": {
+          "en": "CTC-DM walkthrough: 3D model and contour lines",
+          "fr": "Visite de la plateforme CTC-DM : modèle 3D et courbes de niveau",
+          "ar": "جولة في منصة CTC-DM: النموذج ثلاثي الأبعاد وخطوط الكنتور"
+        }
       }
     ]
   },
@@ -460,8 +498,8 @@
     "categories": [
       "uav"
     ],
-    "cover": "media/ctc04_hexa.jpg",
-    "preview": "media/drone_flight.mp4",
+    "cover": "media/ctc-fleet_20221121_143654.jpg",
+    "preview": "media/ctc-fleet_20221121_143654.mp4",
     "title": {
       "en": "CTC UAV fleet: build and upgrade",
       "fr": "Flotte de drones du CTC : construction et mise à niveau",
@@ -509,6 +547,16 @@
       }
     ],
     "media": [
+      {
+        "type": "video",
+        "src": "media/ctc-fleet_20221121_143654.mp4",
+        "poster": "media/ctc-fleet_20221121_143654.jpg",
+        "caption": {
+          "en": "Preparing the drone before a desert flight (2022)",
+          "fr": "Préparation du drone avant un vol dans le désert (2022)",
+          "ar": "تجهيز الدرون قبل الطيران في الصحراء (2022)"
+        }
+      },
       {
         "type": "video",
         "src": "media/drone_flight.mp4",
@@ -883,6 +931,26 @@
           "fr": "Développement de l'électronique",
           "ar": "تطوير الإلكترونيات"
         }
+      },
+      {
+        "type": "video",
+        "src": "media/itri-space_vid_20251027_wa0001.mp4",
+        "poster": "media/itri-space_vid_20251027_wa0001.jpg",
+        "caption": {
+          "en": "Night firing test (October 2025)",
+          "fr": "Essai de mise à feu de nuit (octobre 2025)",
+          "ar": "اختبار إشعال ليلي (أكتوبر 2025)"
+        }
+      },
+      {
+        "type": "video",
+        "src": "media/itri-space_canada_test.mp4",
+        "poster": "media/itri-space_canada_test.jpg",
+        "caption": {
+          "en": "Aerodynamics test in Canada",
+          "fr": "Essai aérodynamique au Canada",
+          "ar": "اختبار الديناميكا الهوائية في كندا"
+        }
       }
     ]
   },
@@ -989,8 +1057,8 @@
       "ai",
       "iot"
     ],
-    "cover": "media/npk_probe.jpg",
-    "preview": "",
+    "cover": "media/geo-ai_sheep_traking_and_counting.jpg",
+    "preview": "media/geo-ai_sheep_traking_and_counting.mp4",
     "title": {
       "en": "AI for agriculture and geospatial data",
       "fr": "IA pour l'agriculture et les données géospatiales",
@@ -1047,6 +1115,16 @@
       }
     ],
     "media": [
+      {
+        "type": "video",
+        "src": "media/geo-ai_sheep_traking_and_counting.mp4",
+        "poster": "media/geo-ai_sheep_traking_and_counting.jpg",
+        "caption": {
+          "en": "Detecting, tracking and counting sheep in drone footage",
+          "fr": "Détection, suivi et comptage des moutons sur images de drone",
+          "ar": "كشف الأغنام وتتبعها وعدّها في صور الدرون"
+        }
+      },
       {
         "type": "image",
         "src": "media/npk_probe.jpg",
