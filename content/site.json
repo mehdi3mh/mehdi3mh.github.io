@@ -163,9 +163,9 @@
     {
       "year": "2025",
       "text": {
-        "en": "MISBAR 2.0 design, UAV fleet upgrade, crack-monitoring system, soil machine learning (Ghardaïa), university teaching in M'sila.",
-        "fr": "Conception de MISBAR 2.0, mise à niveau de la flotte de drones, système de surveillance des fissures, apprentissage automatique des sols (Ghardaïa), enseignement à M'sila.",
-        "ar": "تصميم MISBAR 2.0، وترقية أسطول الدرونات، ونظام مراقبة الشقوق، والتعلم الآلي للتربة (غرداية)، والتدريس الجامعي في المسيلة."
+        "en": "MISBAR 2.0 design, UAV fleet upgrade, crack-monitoring system, soil machine learning (Ghardaïa).",
+        "fr": "Conception de MISBAR 2.0, mise à niveau de la flotte de drones, système de surveillance des fissures, apprentissage automatique des sols (Ghardaïa).",
+        "ar": "تصميم MISBAR 2.0، وترقية أسطول الدرونات، ونظام مراقبة الشقوق، والتعلم الآلي للتربة (غرداية)."
       }
     },
     {
@@ -321,14 +321,6 @@
         "en": "Invited talk: “CTC: Toward Smart Civil Engineering and Environmental Monitoring”, Université Salah Boubnider Constantine 3",
         "fr": "Conférence invitée : « CTC : vers un génie civil intelligent et la surveillance environnementale », Université Salah Boubnider Constantine 3",
         "ar": "محاضرة بدعوة: «CTC: نحو هندسة مدنية ذكية ومراقبة بيئية»، جامعة صالح بوبنيدر قسنطينة 3"
-      }
-    },
-    {
-      "year": "2025",
-      "text": {
-        "en": "University teaching in M'sila: Advanced Algorithms and Artificial Intelligence",
-        "fr": "Enseignement universitaire à M'sila : algorithmique avancée et intelligence artificielle",
-        "ar": "تدريس جامعي في المسيلة: الخوارزميات المتقدمة والذكاء الاصطناعي"
       }
     },
     {
@@ -511,9 +503,9 @@
       "ar": "التكوين"
     },
     "talks_title": {
-      "en": "Talks, teaching, reports",
-      "fr": "Conférences, enseignement, rapports",
-      "ar": "محاضرات وتدريس وتقارير"
+      "en": "Talks, reports",
+      "fr": "Conférences, rapports",
+      "ar": "محاضرات وتقارير"
     },
     "lang_title": {
       "en": "Languages",
