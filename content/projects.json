@@ -788,7 +788,7 @@
   {
     "id": "itri-space",
     "featured": true,
-    "years": "2024 – 2026",
+    "years": "2023 – 2026",
     "categories": [
       "aerospace"
     ],
@@ -817,7 +817,7 @@
     "stack": [],
     "metrics": [
       {
-        "value": 2024,
+        "value": 2023,
         "unit": "",
         "label": {
           "en": "project start",
@@ -834,9 +834,9 @@
           "ar": "نظرة عامة"
         },
         "p": {
-          "en": "A self-funded effort, started in 2024, to build a liquid-propellant rocket engine in Algeria, as a first step toward a small launcher for nanosatellites. With a small team I designed and machined the engine and built its test stand and measurement electronics. The engine was hot-fired at a desert test site in December 2025.",
-          "fr": "Une initiative autofinancée, lancée en 2024, pour construire un moteur-fusée à ergols liquides en Algérie, première étape vers un petit lanceur de nanosatellites. Avec une petite équipe, j'ai conçu et usiné le moteur et construit son banc d'essai et son électronique de mesure. Le moteur a été mis à feu sur un site désertique en décembre 2025.",
-          "ar": "مبادرة بتمويل ذاتي بدأت عام 2024 لبناء محرك صاروخي بالوقود السائل في الجزائر، خطوةً أولى نحو صاروخ صغير لإطلاق الأقمار النانوية. صمّمت مع فريق صغير المحرك وصنعناه، وبنينا منصة اختباره وإلكترونيات القياس. وأُشعل المحرك في موقع اختبار صحراوي في ديسمبر 2025."
+          "en": "A self-funded effort to build a liquid-propellant rocket engine in Algeria, as a first step toward a small launcher for nanosatellites. Engine development began in 2023 and the startup was launched in 2024. With a small team I designed and machined the engine and built its test stand and measurement electronics. The engine was hot-fired at a desert test site in December 2025.",
+          "fr": "Une initiative autofinancée pour construire un moteur-fusée à ergols liquides en Algérie, première étape vers un petit lanceur de nanosatellites. Le développement du moteur a commencé en 2023 et la startup a été lancée en 2024. Avec une petite équipe, j'ai conçu et usiné le moteur et construit son banc d'essai et son électronique de mesure. Le moteur a été mis à feu sur un site désertique en décembre 2025.",
+          "ar": "مبادرة بتمويل ذاتي لبناء محرك صاروخي بالوقود السائل في الجزائر، خطوةً أولى نحو صاروخ صغير لإطلاق الأقمار النانوية. بدأ تطوير المحرك عام 2023، وانطلقت المؤسسة الناشئة عام 2024. صمّمت مع فريق صغير المحرك وصنعناه، وبنينا منصة اختباره وإلكترونيات القياس. وأُشعل المحرك في موقع اختبار صحراوي في ديسمبر 2025."
         }
       }
     ],

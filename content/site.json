@@ -123,9 +123,9 @@
     {
       "year": "2019",
       "text": {
-        "en": "Bachelor's degree (Licence), University of Ghardaïa: self-driving RC car with deep learning.",
-        "fr": "Licence, Université de Ghardaïa : voiture RC autonome par apprentissage profond.",
-        "ar": "ليسانس، جامعة غرداية: سيارة RC ذاتية القيادة بالتعلم العميق."
+        "en": "Bachelor's degree (Licence) in Mathematics and Computer Science, University of Ghardaïa: self-driving RC car with deep learning.",
+        "fr": "Licence en mathématiques et informatique, Université de Ghardaïa : voiture RC autonome par apprentissage profond.",
+        "ar": "ليسانس في الرياضيات والإعلام الآلي، جامعة غرداية: سيارة RC ذاتية القيادة بالتعلم العميق."
       }
     },
     {
@@ -147,17 +147,17 @@
     {
       "year": "2023",
       "text": {
-        "en": "MISBAR v1.0 field tests in the Annaba port silos and in Boumerdès.",
-        "fr": "Essais terrain de MISBAR v1.0 dans les silos du port d'Annaba et à Boumerdès.",
-        "ar": "اختبارات MISBAR 1.0 الميدانية في صوامع ميناء عنابة وبومرداس."
+        "en": "MISBAR v1.0 field tests in the Annaba port silos and in Boumerdès. Development of the liquid rocket engine begins.",
+        "fr": "Essais terrain de MISBAR v1.0 dans les silos du port d'Annaba et à Boumerdès. Début du développement du moteur-fusée à ergols liquides.",
+        "ar": "اختبارات MISBAR 1.0 الميدانية في صوامع ميناء عنابة وبومرداس. وبداية تطوير المحرك الصاروخي بالوقود السائل."
       }
     },
     {
       "year": "2024",
       "text": {
-        "en": "Co-founded ITRI Space: liquid rocket engine project begins. Invited talk at Constantine 3 University. Smart compression press.",
-        "fr": "Cofondation d'ITRI Space : début du projet de moteur-fusée à ergols liquides. Conférence invitée à l'Université Constantine 3. Presse de compression intelligente.",
-        "ar": "المشاركة في تأسيس ITRI Space وانطلاق مشروع المحرك الصاروخي بالوقود السائل. محاضرة بدعوة في جامعة قسنطينة 3. مكبس الضغط الذكي."
+        "en": "Co-founded the startup ITRI Space around the rocket engine project. Invited talk at Constantine 3 University. Smart compression press.",
+        "fr": "Cofondation de la startup ITRI Space autour du projet de moteur-fusée. Conférence invitée à l'Université Constantine 3. Presse de compression intelligente.",
+        "ar": "المشاركة في تأسيس المؤسسة الناشئة ITRI Space حول مشروع المحرك الصاروخي. محاضرة بدعوة في جامعة قسنطينة 3. مكبس الضغط الذكي."
       }
     },
     {
@@ -308,9 +308,9 @@
     {
       "year": "2019",
       "text": {
-        "en": "Bachelor's degree (Licence), University of Ghardaïa. Graduation project: a self-driving RC car using deep learning",
-        "fr": "Licence, Université de Ghardaïa. Projet de fin d'études : voiture RC autonome par apprentissage profond",
-        "ar": "ليسانس، جامعة غرداية. مشروع التخرج: سيارة RC ذاتية القيادة بالتعلم العميق"
+        "en": "Bachelor's degree (Licence) in Mathematics and Computer Science, University of Ghardaïa. Graduation project: a self-driving RC car using deep learning",
+        "fr": "Licence en mathématiques et informatique, Université de Ghardaïa. Projet de fin d'études : voiture RC autonome par apprentissage profond",
+        "ar": "ليسانس في الرياضيات والإعلام الآلي، جامعة غرداية. مشروع التخرج: سيارة RC ذاتية القيادة بالتعلم العميق"
       }
     }
   ],
