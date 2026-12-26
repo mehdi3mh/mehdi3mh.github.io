@@ -1210,24 +1210,6 @@
       },
       {
         "type": "image",
-        "src": "media/npk_probe.jpg",
-        "caption": {
-          "en": "NPK soil probe in the field",
-          "fr": "Sonde NPK sur le terrain",
-          "ar": "مجس NPK في الميدان"
-        }
-      },
-      {
-        "type": "image",
-        "src": "media/npk_box.jpg",
-        "caption": {
-          "en": "Inside the handheld soil device",
-          "fr": "L'intérieur de l'appareil portable",
-          "ar": "داخل جهاز التربة المحمول"
-        }
-      },
-      {
-        "type": "image",
         "src": "media/sqi_xgb.jpg",
         "caption": {
           "en": "XGBoost soil-parameter map, Ghardaïa",
