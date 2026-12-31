@@ -208,14 +208,14 @@
     "cover": "media/crack_pcb.jpg",
     "preview": "media/crack_network.mp4",
     "title": {
-      "en": "Wireless crack monitoring",
-      "fr": "Surveillance sans fil des fissures",
-      "ar": "مراقبة الشقوق لاسلكياً"
+      "en": "Wireless crack monitoring (prototype)",
+      "fr": "Surveillance sans fil des fissures (prototype)",
+      "ar": "مراقبة الشقوق لاسلكياً (نموذج أولي)"
     },
     "tagline": {
-      "en": "Battery-powered LoRaWAN nodes that tell real structural movement apart from thermal expansion",
-      "fr": "Des nœuds LoRaWAN sur batterie qui distinguent le vrai mouvement structurel de la dilatation thermique",
-      "ar": "عُقد LoRaWAN تعمل بالبطارية تميّز الحركة الحقيقية للبناء عن التمدد الحراري"
+      "en": "Prototype of battery-powered LoRaWAN nodes, designed to tell real structural movement apart from thermal expansion",
+      "fr": "Prototype de nœuds LoRaWAN sur batterie, conçus pour distinguer le vrai mouvement structurel de la dilatation thermique",
+      "ar": "نموذج أولي لعُقد LoRaWAN تعمل بالبطارية، مصمَّمة لتمييز الحركة الحقيقية للبناء عن التمدد الحراري"
     },
     "org": {
       "en": "CTC",
@@ -230,12 +230,21 @@
     "stack": [],
     "metrics": [
       {
+        "value": 0.15,
+        "unit": "µm",
+        "label": {
+          "en": "displacement-sensor noise in the lab",
+          "fr": "bruit du capteur de déplacement au laboratoire",
+          "ar": "ضجيج حساس الإزاحة في المخبر"
+        }
+      },
+      {
         "value": 15,
         "unit": "min",
         "label": {
-          "en": "measurement interval",
-          "fr": "intervalle de mesure",
-          "ar": "الفاصل بين القياسات"
+          "en": "target measurement interval",
+          "fr": "intervalle de mesure visé",
+          "ar": "الفاصل المستهدف بين القياسات"
         }
       }
     ],
@@ -247,9 +256,9 @@
           "ar": "نظرة عامة"
         },
         "p": {
-          "en": "A network of small battery-powered sensors fixed across cracks in buildings. They measure crack opening and temperature automatically and send the readings wirelessly to a dashboard, so engineers can see whether a crack is really growing or only moving with the seasons, without visiting the site.",
-          "fr": "Un réseau de petits capteurs sur batterie fixés de part et d'autre des fissures des bâtiments. Ils mesurent automatiquement l'ouverture de la fissure et la température, et envoient les données sans fil vers un tableau de bord : les ingénieurs savent ainsi si une fissure évolue réellement ou si elle suit seulement les saisons, sans se déplacer sur le site.",
-          "ar": "شبكة من حساسات صغيرة تعمل بالبطارية تُثبَّت على الشقوق في المباني. تقيس تلقائياً اتساع الشق والحرارة، وترسل القراءات لاسلكياً إلى لوحة عرض، فيعرف المهندسون هل الشق يتّسع فعلاً أم يتحرك فقط مع تغير الفصول، دون التنقل إلى الموقع."
+          "en": "A prototype network of small battery-powered sensors, designed to be fixed across cracks in buildings. Each node is meant to measure crack opening and temperature and send the readings wirelessly to a dashboard, so engineers can see whether a crack is really growing or only moving with the seasons. So far the displacement sensor has been validated in the lab (200 valid readings out of 200), the node board is designed, and the gateway and network server are set up. The full radio test is the next step.",
+          "fr": "Un prototype de réseau de petits capteurs sur batterie, conçus pour être fixés de part et d'autre des fissures des bâtiments. Chaque nœud doit mesurer l'ouverture de la fissure et la température, puis envoyer les données sans fil vers un tableau de bord, pour que les ingénieurs sachent si une fissure évolue réellement ou si elle suit seulement les saisons. À ce jour, le capteur de déplacement est validé au laboratoire (200 lectures réussies sur 200), la carte du nœud est conçue, et la passerelle et le serveur réseau sont installés. L'essai radio complet est la prochaine étape.",
+          "ar": "نموذج أولي لشبكة من حساسات صغيرة تعمل بالبطارية، مصمَّمة لتُثبَّت على الشقوق في المباني. صُمّمت كل عقدة لتقيس اتساع الشق والحرارة وترسل القراءات لاسلكياً إلى لوحة عرض، حتى يعرف المهندسون هل الشق يتّسع فعلاً أم يتحرك فقط مع تغير الفصول. حتى الآن جرى التحقق من حساس الإزاحة في المخبر (200 قراءة ناجحة من 200)، وصُمّمت لوحة العقدة، ورُكّبت البوابة وخادم الشبكة. والخطوة التالية هي اختبار الراديو الكامل."
         }
       }
     ],
@@ -259,9 +268,9 @@
         "src": "media/crack_network.mp4",
         "poster": "media/crack_network.jpg",
         "caption": {
-          "en": "How the network works on a building",
-          "fr": "Fonctionnement du réseau sur un bâtiment",
-          "ar": "طريقة عمل الشبكة على مبنى"
+          "en": "How the network is designed to work on a building (animation)",
+          "fr": "Fonctionnement prévu du réseau sur un bâtiment (animation)",
+          "ar": "طريقة العمل المصمَّمة للشبكة على مبنى (رسم متحرك)"
         }
       },
       {
@@ -305,9 +314,9 @@
         "type": "image",
         "src": "media/crack_dash.jpg",
         "caption": {
-          "en": "Monitoring dashboard at CTC",
-          "fr": "Tableau de bord au CTC",
-          "ar": "لوحة المراقبة في CTC"
+          "en": "Planned monitoring dashboard (illustration, sample data)",
+          "fr": "Tableau de bord prévu (illustration, données d'exemple)",
+          "ar": "لوحة المراقبة المخطط لها (تصوّر توضيحي ببيانات تجريبية)"
         }
       },
       {

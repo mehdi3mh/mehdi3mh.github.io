@@ -66,19 +66,19 @@
   },
   "about": {
     "en": [
-      "I am a development engineer at CTC, Algeria's national body for the technical control of construction. Since 2022 I have led R&D on robotic, AI and IoT tools for inspecting structures: a robot that maps cracks inside 80 m grain silos, a wireless network that tracks crack movement in buildings, and a drone workflow that rebuilds sites in 3D.",
+      "I am a development engineer at CTC, Algeria's national body for the technical control of construction. Since 2022 I have led R&D on robotic, AI and IoT tools for inspecting structures: a robot that maps cracks inside 80 m grain silos, a prototype wireless network for tracking crack movement in buildings, and a drone workflow that rebuilds sites in 3D.",
       "Outside CTC, I co-founded ITRI Space, a self-funded effort to build a liquid-propellant rocket engine in Algeria.",
-      "I work across the whole stack: mechanics, PCBs, firmware, flight control, computer vision and machine learning. Every system on this page was built, broken and fixed in the field."
+      "I work across the whole stack: mechanics, PCBs, firmware, flight control, computer vision and machine learning. Most systems on this page were built, broken and fixed in the field; the newest are still prototypes."
     ],
     "fr": [
-      "Je suis ingénieur de développement au CTC, l'organisme national algérien de contrôle technique de la construction. Depuis 2022, je dirige la R&D sur des outils robotiques, d'IA et d'IoT pour l'inspection des ouvrages : un robot qui cartographie les fissures dans des silos de 80 m, un réseau sans fil qui suit l'évolution des fissures dans les bâtiments, et une chaîne drone qui reconstruit les chantiers en 3D.",
+      "Je suis ingénieur de développement au CTC, l'organisme national algérien de contrôle technique de la construction. Depuis 2022, je dirige la R&D sur des outils robotiques, d'IA et d'IoT pour l'inspection des ouvrages : un robot qui cartographie les fissures dans des silos de 80 m, un prototype de réseau sans fil pour suivre l'évolution des fissures dans les bâtiments, et une chaîne drone qui reconstruit les chantiers en 3D.",
       "En dehors du CTC, j'ai cofondé ITRI Space, une initiative autofinancée pour construire un moteur-fusée à ergols liquides en Algérie.",
-      "Je travaille sur toute la chaîne : mécanique, circuits imprimés, firmware, contrôle de vol, vision par ordinateur et apprentissage automatique. Chaque système présenté ici a été construit, cassé et réparé sur le terrain."
+      "Je travaille sur toute la chaîne : mécanique, circuits imprimés, firmware, contrôle de vol, vision par ordinateur et apprentissage automatique. La plupart des systèmes présentés ici ont été construits, cassés et réparés sur le terrain ; les plus récents sont encore des prototypes."
     ],
     "ar": [
-      "أنا مهندس تطوير في CTC، الهيئة الوطنية للمراقبة التقنية للبناء في الجزائر. منذ 2022 أقود البحث والتطوير في أدوات روبوتية وأدوات ذكاء اصطناعي وإنترنت الأشياء لفحص المنشآت: روبوت يرسم خرائط الشقوق داخل صوامع بعمق 80 م، وشبكة لاسلكية تتابع تطور الشقوق في المباني، وسلسلة عمل بالدرون تعيد بناء الورشات في ثلاثة أبعاد.",
+      "أنا مهندس تطوير في CTC، الهيئة الوطنية للمراقبة التقنية للبناء في الجزائر. منذ 2022 أقود البحث والتطوير في أدوات روبوتية وأدوات ذكاء اصطناعي وإنترنت الأشياء لفحص المنشآت: روبوت يرسم خرائط الشقوق داخل صوامع بعمق 80 م، ونموذج أولي لشبكة لاسلكية لمتابعة تطور الشقوق في المباني، وسلسلة عمل بالدرون تعيد بناء الورشات في ثلاثة أبعاد.",
       "وخارج CTC، شاركت في تأسيس ITRI Space، وهي مبادرة بتمويل ذاتي لبناء محرك صاروخي بالوقود السائل في الجزائر.",
-      "أعمل على السلسلة كاملة: الميكانيك، والدارات المطبوعة، والبرمجيات المدمجة، والتحكم في الطيران، والرؤية الحاسوبية، والتعلم الآلي. كل نظام في هذه الصفحة بُني وتعطّل وأُصلح في الميدان."
+      "أعمل على السلسلة كاملة: الميكانيك، والدارات المطبوعة، والبرمجيات المدمجة، والتحكم في الطيران، والرؤية الحاسوبية، والتعلم الآلي. معظم الأنظمة في هذه الصفحة بُنيت وتعطّلت وأُصلحت في الميدان، وأحدثها ما زال نموذجاً أولياً."
     ]
   },
   "stats": [
@@ -163,17 +163,17 @@
     {
       "year": "2025",
       "text": {
-        "en": "MISBAR 2.0 design, UAV fleet upgrade, crack-monitoring system, soil machine learning (Ghardaïa).",
-        "fr": "Conception de MISBAR 2.0, mise à niveau de la flotte de drones, système de surveillance des fissures, apprentissage automatique des sols (Ghardaïa).",
-        "ar": "تصميم MISBAR 2.0، وترقية أسطول الدرونات، ونظام مراقبة الشقوق، والتعلم الآلي للتربة (غرداية)."
+        "en": "MISBAR 2.0 design, UAV fleet upgrade, crack-monitoring prototype, soil machine learning (Ghardaïa).",
+        "fr": "Conception de MISBAR 2.0, mise à niveau de la flotte de drones, prototype de surveillance des fissures, apprentissage automatique des sols (Ghardaïa).",
+        "ar": "تصميم MISBAR 2.0، وترقية أسطول الدرونات، ونموذج أولي لمراقبة الشقوق، والتعلم الآلي للتربة (غرداية)."
       }
     },
     {
       "year": "2026",
       "text": {
-        "en": "Edge-AI fire-detection UAV, wireless crack monitoring, smart safety helmet, national AI-strategy report. Engine hot-fire in the desert (Dec 2025).",
-        "fr": "Drone de détection d'incendie à IA embarquée, surveillance sans fil des fissures, casque de sécurité intelligent, rapport sur la stratégie nationale de l'IA. Essai à feu du moteur dans le désert (déc. 2025).",
-        "ar": "درون كشف الحرائق بالذكاء الاصطناعي المدمج، ومراقبة الشقوق لاسلكياً، وخوذة السلامة الذكية، وتقرير الاستراتيجية الوطنية للذكاء الاصطناعي. واختبار إشعال المحرك في الصحراء (ديسمبر 2025)."
+        "en": "Edge-AI fire-detection UAV, wireless crack-monitoring prototype, smart safety helmet, national AI-strategy report. Engine hot-fire in the desert (Dec 2025).",
+        "fr": "Drone de détection d'incendie à IA embarquée, prototype de surveillance sans fil des fissures, casque de sécurité intelligent, rapport sur la stratégie nationale de l'IA. Essai à feu du moteur dans le désert (déc. 2025).",
+        "ar": "درون كشف الحرائق بالذكاء الاصطناعي المدمج، والنموذج الأولي لمراقبة الشقوق لاسلكياً، وخوذة السلامة الذكية، وتقرير الاستراتيجية الوطنية للذكاء الاصطناعي. واختبار إشعال المحرك في الصحراء (ديسمبر 2025)."
       }
     }
   ],
